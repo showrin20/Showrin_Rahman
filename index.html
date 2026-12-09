@@ -13,6 +13,50 @@
   <style>
     html {
       scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      overflow-x: hidden;
+    }
+
+    img,
+    iframe {
+      max-width: 100%;
+    }
+
+    h1,
+    h2,
+    h3,
+    p,
+    li,
+    a,
+    span {
+      overflow-wrap: anywhere;
+    }
+
+    section[id] {
+      scroll-margin-top: 4.5rem;
+    }
+
+    #sidebar {
+      height: 100vh;
+      height: 100dvh;
+    }
+
+    .pill-scroll {
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .pill-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    @media (min-width: 768px) {
+      section[id] {
+        scroll-margin-top: 1rem;
+      }
     }
 
     @keyframes pageIn {
@@ -133,13 +177,13 @@
     </div>
 
     <!-- Main Content -->
-    <div id="main-content" class="md:ml-64 pt-14 md:pt-0 px-4 py-6 md:p-12 w-full max-w-4xl">
+    <div id="main-content" class="md:ml-64 pt-20 md:pt-0 px-4 pb-6 sm:px-6 md:p-8 lg:p-12 w-full min-w-0 max-w-4xl">
 
       <!-- Header -->
       <section class="mb-8 text-center">
-        <h1 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-100">Showrin Rahman</h1>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-100">Showrin Rahman</h1>
         <!-- Mobile quick-nav pills -->
-        <div class="md:hidden flex gap-2 overflow-x-auto pb-1 mt-4 justify-start">
+        <div class="md:hidden pill-scroll flex gap-2 overflow-x-auto pb-1 mt-4 justify-start">
           <a href="#About"
             class="whitespace-nowrap px-3 py-1.5 bg-white dark:bg-gray-800 text-xs text-gray-700 dark:text-gray-300 rounded-full shadow border border-gray-200 dark:border-gray-700">About</a>
           <a href="#Education"
@@ -150,6 +194,8 @@
             class="whitespace-nowrap px-3 py-1.5 bg-white dark:bg-gray-800 text-xs text-gray-700 dark:text-gray-300 rounded-full shadow border border-gray-200 dark:border-gray-700">Projects</a>
           <a href="#Experience"
             class="whitespace-nowrap px-3 py-1.5 bg-white dark:bg-gray-800 text-xs text-gray-700 dark:text-gray-300 rounded-full shadow border border-gray-200 dark:border-gray-700">Experience</a>
+          <a href="#Skills"
+            class="whitespace-nowrap px-3 py-1.5 bg-white dark:bg-gray-800 text-xs text-gray-700 dark:text-gray-300 rounded-full shadow border border-gray-200 dark:border-gray-700">Skills</a>
           <a href="#Awards"
             class="whitespace-nowrap px-3 py-1.5 bg-white dark:bg-gray-800 text-xs text-gray-700 dark:text-gray-300 rounded-full shadow border border-gray-200 dark:border-gray-700">Awards</a>
           <a href="#Media"
@@ -161,9 +207,9 @@
 
       <!-- About -->
       <section class="mb-10" id="About">
-        <h2 class="text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">About</h2>
-        <div class="flex flex-col md:flex-row items-start gap-5">
-          <img alt="Showrin Rahman" class="rounded-full flex-shrink-0 mx-auto md:mx-0 shadow-md" height="130"
+        <h2 class="text-xl sm:text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">About</h2>
+        <div class="flex flex-col md:flex-row items-start gap-5 w-full">
+          <img alt="Showrin Rahman" class="rounded-full flex-shrink-0 mx-auto md:mx-0 shadow-md w-28 h-28 sm:w-32 sm:h-32 object-cover" height="130"
             src="images/Showrin Rahman.jpg" width="130" />
           <div class="flex-1 min-w-0">
             <p class="text-gray-700 dark:text-gray-300 mb-3 text-sm md:text-base leading-relaxed">
@@ -180,7 +226,7 @@
             </p>
 
             <!-- Quick Profile Grid: Less Text, More Info -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-4">
+            <div class="grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-4 gap-2 mb-4">
               <div class="bg-gray-50 dark:bg-gray-800/80 p-2.5 rounded-lg border border-gray-200 dark:border-gray-700">
                 <p class="text-[11px] font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400">Academic Result</p>
                 <p class="text-xs font-semibold text-gray-900 dark:text-gray-100 mt-0.5">BSc Computer Science</p>
@@ -232,9 +278,9 @@
 
       <!-- Education -->
       <section class="mb-10" id="Education">
-        <h2 class="text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">Education & Activities</h2>
+        <h2 class="text-xl sm:text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">Education & Activities</h2>
 
-        <div class="mb-4 p-6 bg-white dark:bg-gray-800 rounded-lg shadow-md">
+        <div class="mb-4 p-4 sm:p-6 bg-white dark:bg-gray-800 rounded-lg shadow-md">
           <h3 class="font-bold text-gray-900 dark:text-gray-100">BRAC University, Dhaka, Bangladesh</h3>
           <p class="italic text-gray-700 dark:text-gray-300 text-sm">June 2021 – September 2025</p>
           <p class="text-gray-700 dark:text-gray-300 text-sm">BSc in Computer Science (CS)</p>
@@ -259,7 +305,7 @@
           </div>
         </div>
 
-        <div class="mb-4 p-6 bg-white dark:bg-gray-800 rounded-lg shadow-md">
+        <div class="mb-4 p-4 sm:p-6 bg-white dark:bg-gray-800 rounded-lg shadow-md">
           <h3 class="font-bold text-gray-900 dark:text-gray-100">Bard College, Annandale-On-Hudson, New York, USA</h3>
           <p class="italic text-gray-700 dark:text-gray-300 text-sm">Jan 2024 – May 2024</p>
           <p class="text-gray-700 dark:text-gray-300 text-sm">Exchange Semester, Spring 2024</p>
@@ -268,7 +314,7 @@
           </p>
         </div>
 
-        <div class="mb-4 p-6 bg-white dark:bg-gray-800 rounded-lg shadow-md">
+        <div class="mb-4 p-4 sm:p-6 bg-white dark:bg-gray-800 rounded-lg shadow-md">
           <h3 class="font-bold text-gray-900 dark:text-gray-100">Holy Cross College, Dhaka, Bangladesh</h3>
           <p class="italic text-gray-700 dark:text-gray-300 text-sm">2018 – 2020</p>
           <p class="text-gray-700 dark:text-gray-300 text-sm">Higher Secondary Certificate</p>
@@ -277,7 +323,7 @@
 
         <h3 class="text-xl font-bold mb-4 mt-6 text-gray-900 dark:text-gray-100">Co-Curricular Activities</h3>
 
-        <div class="mb-4 p-6 bg-white dark:bg-gray-800 rounded-lg shadow-md">
+        <div class="mb-4 p-4 sm:p-6 bg-white dark:bg-gray-800 rounded-lg shadow-md">
           <h3 class="font-bold text-gray-900 dark:text-gray-100">Bracu Mongol Tori, Senior I</h3>
           <p class="italic text-gray-700 dark:text-gray-300 text-sm">Feb 2022 – June 2024</p>
           <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 text-sm mt-2">
@@ -286,7 +332,7 @@
           </ul>
         </div>
 
-        <div class="mb-4 p-6 bg-white dark:bg-gray-800 rounded-lg shadow-md">
+        <div class="mb-4 p-4 sm:p-6 bg-white dark:bg-gray-800 rounded-lg shadow-md">
           <h3 class="font-bold text-gray-900 dark:text-gray-100">Robotics Club of BRAC University — ROBU, Secretary</h3>
           <p class="italic text-gray-700 dark:text-gray-300 text-sm">Nov 2022 – June 2024</p>
           <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 text-sm mt-2">
@@ -298,7 +344,7 @@
 
       <!-- Publications -->
       <section class="mb-10" id="Publications">
-        <h2 class="text-2xl font-bold mb-6 text-gray-900 dark:text-gray-100">Publications</h2>
+        <h2 class="text-xl sm:text-2xl font-bold mb-6 text-gray-900 dark:text-gray-100">Publications</h2>
         <div class="space-y-5">
 
           <div class="p-4 md:p-5 bg-white dark:bg-gray-800 rounded-lg shadow-md border-l-4 border-gray-400">
@@ -321,6 +367,33 @@
               <span class="px-2 py-0.5 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded text-xs">Masked Autoencoders</span>
               <span class="px-2 py-0.5 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded text-xs">GAN Reconstruction</span>
               <span class="px-2 py-0.5 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded text-xs">SAR Segmentation</span>
+            </div>
+          </div>
+
+          <div class="p-4 md:p-5 bg-white dark:bg-gray-800 rounded-lg shadow-md border-l-4 border-rose-500">
+            <div class="flex flex-wrap items-start justify-between gap-2 mb-2">
+              <span
+                class="text-xs font-semibold uppercase tracking-wide text-rose-600 dark:text-rose-400 bg-rose-50 dark:bg-rose-900 px-2 py-0.5 rounded">arXiv
+                2026</span>
+              <span class="text-xs text-gray-500 dark:text-gray-400">Preprint · Nov 2026</span>
+            </div>
+            <h3 class="font-bold text-gray-900 dark:text-gray-100">Benchmarking Geospatial Foundation Models under
+              Calibrated Label Errors</h3>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mt-1 italic">M. M. Saif, S. Rahman, A. Majumder, S. Rahman,
+              M. G. R. Alam — arXiv:2611.30215, 2026</p>
+            <p class="text-sm text-gray-700 dark:text-gray-300 mt-2">
+              Proposes a benchmark protocol for fine-tuning geospatial foundation models when training labels are imperfect, applying four spatially structured label-error types calibrated to equal label mIoU. Evaluated across <strong>9 encoders, 6 decoder heads, and 10 datasets</strong> using paired contrasts with a ±3-point equivalence margin.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mt-3 mb-2">
+              <span class="px-2 py-0.5 bg-rose-50 dark:bg-rose-900/50 text-rose-700 dark:text-rose-300 rounded text-xs font-medium">Geospatial Foundation Models</span>
+              <span class="px-2 py-0.5 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded text-xs">Label Noise</span>
+              <span class="px-2 py-0.5 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded text-xs">Benchmarking</span>
+              <span class="px-2 py-0.5 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded text-xs">Earth Observation</span>
+            </div>
+            <div class="mt-2 flex flex-wrap gap-x-4 gap-y-1 items-center">
+              <a class="text-blue-600 dark:text-blue-400 hover:underline text-sm font-medium"
+                href="https://arxiv.org/abs/2611.30215" target="_blank" rel="noopener">arXiv &rarr;</a>
+              <span class="text-xs text-gray-400">arXiv:2611.30215 · cs.CV</span>
             </div>
           </div>
 
@@ -436,10 +509,34 @@
 
       <!-- Projects -->
       <section class="mb-10" id="Projects">
-        <h2 class="text-2xl font-bold mb-2 text-gray-900 dark:text-gray-100">Research & ML Projects</h2>
+        <h2 class="text-xl sm:text-2xl font-bold mb-2 text-gray-900 dark:text-gray-100">Research & ML Projects</h2>
         <p class="text-sm text-gray-500 dark:text-gray-400 mb-6">Implementation and experimental work underlying or
           adjacent to publications.</p>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+
+          <div class="p-5 bg-white dark:bg-gray-800 rounded-lg shadow-md flex flex-col">
+            <img alt="Elantique landing page" class="mb-4 rounded w-full object-cover object-top h-40 sm:h-48" src="images/elantique.png" loading="lazy">
+            <h3 class="font-bold text-gray-900 dark:text-gray-100">Elantique — Sketch-to-Virtual-Fit Fashion Design</h3>
+            <div class="flex flex-wrap gap-2 mt-1 mb-2">
+              <span class="px-2 py-0.5 text-xs font-semibold text-white bg-pink-600 rounded-full">Web App</span>
+              <span class="px-2 py-0.5 text-xs font-semibold text-white bg-purple-600 rounded-full">Fashion Design · Virtual Try-On</span>
+            </div>
+            <p class="text-sm text-gray-700 dark:text-gray-300 flex-1">Web app that turns a fashion idea into fabric and apparel designs, then lets users try them on in a virtual fitting room. Includes a 24-look runway archive and a virtual try-on feature.</p>
+            <a class="text-blue-600 hover:underline text-sm mt-2 inline-block"
+              href="https://elantique.aibrigade.org/" target="_blank" rel="noopener">Live Site &rarr;</a>
+          </div>
+
+          <div class="p-5 bg-white dark:bg-gray-800 rounded-lg shadow-md flex flex-col">
+            <img alt="gobroaad landing page" class="mb-4 rounded w-full object-cover object-top h-40 sm:h-48" src="images/gobroaad.png" loading="lazy">
+            <h3 class="font-bold text-gray-900 dark:text-gray-100">gobroaad — AI-Powered IELTS Practice</h3>
+            <div class="flex flex-wrap gap-2 mt-1 mb-2">
+              <span class="px-2 py-0.5 text-xs font-semibold text-white bg-blue-600 rounded-full">Web App · Beta</span>
+              <span class="px-2 py-0.5 text-xs font-semibold text-white bg-green-600 rounded-full">EdTech · AI Feedback</span>
+            </div>
+            <p class="text-sm text-gray-700 dark:text-gray-300 flex-1">IELTS preparation platform covering Reading, Listening, Writing, Speaking, Grammar and Vocabulary, with full mock tests, AI feedback on answers, an AI speaking examiner, and a free 15-minute diagnostic to estimate band score.</p>
+            <a class="text-blue-600 hover:underline text-sm mt-2 inline-block"
+              href="https://www.gobroaad.com/" target="_blank" rel="noopener">Live Site &rarr;</a>
+          </div>
 
           <div class="p-5 bg-white dark:bg-gray-800 rounded-lg shadow-md">
             <img alt="Certificate of R&D Collaboration — FlowPay, 276 Holdings Co., Ltd."
@@ -571,7 +668,7 @@
 
       <!-- Experience -->
       <section class="mb-10" id="Experience">
-        <h2 class="text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">Industry Experience</h2>
+        <h2 class="text-xl sm:text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">Industry Experience</h2>
 
         <div class="mb-4 p-4 md:p-5 bg-white dark:bg-gray-800 rounded-lg shadow-md">
           <h3 class="font-bold text-gray-900 dark:text-gray-100 text-sm md:text-base">AI Application Developer — ACI
@@ -677,7 +774,7 @@
 
       <!-- Skills -->
       <section class="mb-10" id="Skills">
-        <h2 class="text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">Technical Skills</h2>
+        <h2 class="text-xl sm:text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">Technical Skills</h2>
         <div class="space-y-4">
           <div>
             <h3 class="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-2">Research &
@@ -741,7 +838,7 @@
               Proficiency</h3>
             <div class="flex flex-wrap gap-3 items-center">
               <div
-                class="flex items-center gap-2 px-3 py-1.5 bg-blue-50 dark:bg-blue-900 rounded-lg border border-blue-200 dark:border-blue-700">
+                class="flex flex-wrap items-center gap-x-2 gap-y-1 px-3 py-1.5 bg-blue-50 dark:bg-blue-900 rounded-lg border border-blue-200 dark:border-blue-700">
                 <span class="font-black text-sm text-gray-900 dark:text-gray-100">IELTS</span>
                 <span class="text-sm font-bold text-blue-600 dark:text-blue-400">7.5</span>
                 <span class="text-xs text-gray-500 dark:text-gray-400">Overall · C1</span>
@@ -757,9 +854,9 @@
 
       <!-- Awards -->
       <section class="mb-10" id="Awards">
-        <h2 class="text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">Awards & Honors</h2>
+        <h2 class="text-xl sm:text-2xl font-bold mb-4 text-gray-900 dark:text-gray-100">Awards & Honors</h2>
         <p class="text-sm text-gray-500 dark:text-gray-400 mb-5">Scholarships, competitions, and recognition</p>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
 
           <div class="p-5 bg-white dark:bg-gray-800 rounded-lg shadow-md border-l-4 border-blue-500">
             <img alt="OSUN Scholarship" class="mb-3 rounded w-full object-cover h-36" src="images/osun.jpeg">
@@ -822,9 +919,9 @@
 
       <!-- Media & Appearances -->
       <section class="mb-10" id="Media">
-        <h2 class="text-2xl font-bold mb-2 text-gray-900 dark:text-gray-100">Media & Appearances</h2>
+        <h2 class="text-xl sm:text-2xl font-bold mb-2 text-gray-900 dark:text-gray-100">Media & Appearances</h2>
         <p class="text-sm text-gray-500 dark:text-gray-400 mb-6">Interviews, talks, and film appearances</p>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
 
           <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden">
             <div class="yt-facade relative w-full cursor-pointer group" style="padding-top: 56.25%;" data-id="t2ZhGVcpM8o">
@@ -897,11 +994,11 @@
         </div>
       </section>
 
-      <footer class="text-center text-white bg-gray-900 py-6 rounded-lg">
+      <footer class="text-center text-white bg-gray-900 py-6 px-4 rounded-lg">
         <p class="text-sm mb-1">Open to graduate research opportunities &amp; research collaborations</p>
         <p class="text-sm mb-2"><a href="mailto:showrinrahman26@gmail.com"
             class="underline hover:text-blue-300">showrinrahman26@gmail.com</a></p>
-        <p class="text-xs text-gray-500">© 2025 Showrin Rahman</p>
+        <p class="text-xs text-gray-500">© 2026 Showrin Rahman</p>
       </footer>
     </div>
   </div>
