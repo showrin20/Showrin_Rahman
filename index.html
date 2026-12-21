@@ -118,23 +118,89 @@
 
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      html { scroll-behavior: smooth; }
+      html {
+        scroll-behavior: smooth;
+      }
     }
-    body { overflow-x: hidden; -webkit-font-smoothing: antialiased; }
-    img, iframe { max-width: 100%; }
-    p, li, a, span, h1, h2, h3 { overflow-wrap: break-word; }
-    section[id] { scroll-margin-top: 4.5rem; }
-    @media (min-width: 1024px) { section[id] { scroll-margin-top: 1.5rem; } }
-    #sidebar { height: 100vh; height: 100dvh; }
-    .no-scrollbar { scrollbar-width: none; }
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    details > summary::-webkit-details-marker { display: none; }
-    :focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; border-radius: 4px; }
-    html { accent-color: #1d4ed8; caret-color: #1d4ed8; scrollbar-color: #cbd5e1 transparent; }
-    html.dark { accent-color: #60a5fa; caret-color: #60a5fa; scrollbar-color: #334155 transparent; }
-    ::selection { background: #bfdbfe; color: #0f172a; }
-    html.dark ::selection { background: #1e3a8a; color: #f8fafc; }
-    .link { text-underline-offset: 3px; }
+
+    body {
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img,
+    iframe {
+      max-width: 100%;
+    }
+
+    p,
+    li,
+    a,
+    span,
+    h1,
+    h2,
+    h3 {
+      overflow-wrap: break-word;
+    }
+
+    section[id] {
+      scroll-margin-top: 4.5rem;
+    }
+
+    @media (min-width: 1024px) {
+      section[id] {
+        scroll-margin-top: 1.5rem;
+      }
+    }
+
+    #sidebar {
+      height: 100vh;
+      height: 100dvh;
+    }
+
+    .no-scrollbar {
+      scrollbar-width: none;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    details>summary::-webkit-details-marker {
+      display: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid #2563eb;
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    html {
+      accent-color: #1d4ed8;
+      caret-color: #1d4ed8;
+      scrollbar-color: #cbd5e1 transparent;
+    }
+
+    html.dark {
+      accent-color: #60a5fa;
+      caret-color: #60a5fa;
+      scrollbar-color: #334155 transparent;
+    }
+
+    ::selection {
+      background: #bfdbfe;
+      color: #0f172a;
+    }
+
+    html.dark ::selection {
+      background: #1e3a8a;
+      color: #f8fafc;
+    }
+
+    .link {
+      text-underline-offset: 3px;
+    }
   </style>
 </head>
 
@@ -151,13 +217,15 @@
       <i class="fas fa-bars"></i>
     </button>
     <a href="#About" class="mr-auto flex items-center" aria-label="Showrin Rahman">
-      <video class="h-9 w-9 flex-none rounded-full bg-white object-cover" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback preload="auto"
-        poster="images/web/logo-sketch-poster.webp" aria-label="Animated sketch portrait of Showrin Rahman" data-logo>
+      <video class="h-9 w-9 flex-none rounded-full bg-white object-cover" autoplay muted loop playsinline
+        disablepictureinpicture disableremoteplayback preload="auto" poster="images/web/logo-sketch-poster.webp"
+        aria-label="Animated sketch portrait of Showrin Rahman" data-logo>
         <source src="images/web/logo-sketch.webm" type="video/webm">
         <source src="images/web/logo-sketch.mp4" type="video/mp4">
       </video>
     </a>
-    <a href="CV_OF_Showrin_Rahman.pdf" class="btn-sm" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> CV</a>
+    <a href="CV_OF_Showrin_Rahman.pdf" class="btn-sm" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i>
+      CV</a>
     <button class="icon-btn theme-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon dark:hidden"></i><i
         class="fas fa-sun hidden dark:inline"></i></button>
   </header>
@@ -172,7 +240,8 @@
 
     <div class="px-1 text-center">
       <a href="#About" class="inline-block">
-        <video class="mx-auto h-28 w-28 rounded-full bg-white object-cover ring-4 ring-blue-100 dark:ring-blue-500/20" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback preload="auto"
+        <video class="mx-auto h-28 w-28 rounded-full bg-white object-cover ring-4 ring-blue-100 dark:ring-blue-500/20"
+          autoplay muted loop playsinline disablepictureinpicture disableremoteplayback preload="auto"
           poster="images/web/logo-sketch-poster.webp" aria-label="Animated sketch portrait of Showrin Rahman" data-logo>
           <source src="images/web/logo-sketch.webm" type="video/webm">
           <source src="images/web/logo-sketch.mp4" type="video/mp4">
@@ -218,8 +287,9 @@
           aria-label="alphaXiv" title="alphaXiv"><span class="font-serif text-base font-bold leading-none">α</span></a>
         <a href="https://www.youtube.com/@tokenize20" target="_blank" rel="noopener" class="icon-btn"
           aria-label="YouTube" title="YouTube"><i class="fab fa-youtube"></i></a>
-        <button class="icon-btn theme-toggle hidden lg:inline-flex" aria-label="Toggle dark mode" title="Toggle theme"><i
-            class="fas fa-moon dark:hidden"></i><i class="fas fa-sun hidden dark:inline"></i></button>
+        <button class="icon-btn theme-toggle hidden lg:inline-flex" aria-label="Toggle dark mode"
+          title="Toggle theme"><i class="fas fa-moon dark:hidden"></i><i
+            class="fas fa-sun hidden dark:inline"></i></button>
       </div>
     </div>
   </aside>
@@ -237,10 +307,12 @@
             <p class="mt-2 font-serif text-lg text-blue-800 dark:text-blue-300">Computer vision, geospatial AI and
               generative models</p>
             <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">
-              <span class="block sm:inline">AI Application Developer, <span class="font-medium text-slate-800 dark:text-slate-200">ACI PLC</span></span>
+              <span class="block sm:inline">AI Application Developer, <span
+                  class="font-medium text-slate-800 dark:text-slate-200">ACI PLC</span></span>
               <span class="mx-1 hidden text-slate-300 sm:inline dark:text-slate-600">|</span>
-              <span class="block sm:inline">B.Sc. in Computer Science, <span class="font-medium text-slate-800 dark:text-slate-200">BRAC
-                University</span> (2025)</span>
+              <span class="block sm:inline">B.Sc. in Computer Science, <span
+                  class="font-medium text-slate-800 dark:text-slate-200">BRAC
+                  University</span> (2025)</span>
               <span class="mx-1 hidden text-slate-300 sm:inline dark:text-slate-600">|</span>
               <span class="block sm:inline">Dhaka, Bangladesh</span>
             </p>
@@ -274,7 +346,8 @@
             </div>
           </div>
 
-          <div class="mt-6 max-w-[70ch] space-y-4 body-text lg:col-span-7 lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:mt-0 lg:max-w-none xl:col-span-8">
+          <div
+            class="mt-6 max-w-[70ch] space-y-4 body-text lg:col-span-7 lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:mt-0 lg:max-w-none xl:col-span-8">
             <p>
               I am a computer vision researcher from Bangladesh. I completed my B.Sc. in Computer Science at BRAC
               University in 2025 (CGPA 3.62/4.00, cum laude), including a fully funded exchange semester at
@@ -288,26 +361,37 @@
               <a class="link" href="#pub-acdsa">IEEE ACDSA paper</a> on riverbank change detection, my
               <a class="link" href="#pub-thesis">undergraduate thesis</a> on self-supervised segmentation of Synthetic
               Aperture Radar (SAR) imagery with Masked Autoencoders and Mamba, and, most recently, a
-              <a class="link" href="#pub-gfm">benchmark of geospatial foundation models</a> under calibrated label errors.
+              <a class="link" href="#pub-gfm">benchmark of geospatial foundation models</a> under calibrated label
+              errors.
             </p>
             <p>
               Alongside this, I have worked on controllable diffusion models (<a class="link" href="#pub-twig">TWIG</a>,
               <a class="link" href="#pub-textdiffuser">TextDiffuser-RL</a>) and on image deblurring
-              (<a class="link" href="#pub-msfaa">MSFAA, IEEE EUROCON 2025</a>), which I later extended into OCR pipelines
+              (<a class="link" href="#pub-msfaa">MSFAA, IEEE EUROCON 2025</a>), which I later extended into OCR
+              pipelines
               for degraded documents with 276 Holdings in Seoul.
             </p>
             <p>
-              I am seeking PhD positions where I can keep working on label-efficient and robust visual learning for Earth
+              I am seeking PhD positions where I can keep working on label-efficient and robust visual learning for
+              Earth
               observation and climate resilience. I am especially interested in developing practical, efficient, and
               deployable AI solutions with meaningful societal and environmental impact.
             </p>
           </div>
 
-          <ul class="mt-6 flex flex-col gap-y-1.5 border-t border-slate-200 pt-4 text-sm text-slate-600 sm:flex-row sm:flex-wrap sm:gap-x-6 sm:gap-y-2 lg:col-span-5 lg:col-start-8 lg:row-start-2 lg:mt-0 lg:flex-col lg:flex-nowrap lg:gap-0 lg:divide-y lg:divide-slate-100 lg:rounded-2xl lg:border lg:bg-white lg:p-5 lg:shadow-sm xl:col-span-4 xl:col-start-9 dark:border-slate-800 dark:text-slate-400 lg:dark:divide-slate-800 lg:dark:bg-slate-900">
-            <li class="lg:py-2 lg:first:pt-0 lg:last:pb-0"><a class="hover:text-slate-900 dark:hover:text-white" href="#Publications"><strong class="font-semibold text-slate-900 dark:text-white">3</strong> peer-reviewed papers (IEEE ×2, Springer)</a></li>
-            <li class="lg:py-2 lg:first:pt-0 lg:last:pb-0"><a class="hover:text-slate-900 dark:hover:text-white" href="#Publications"><strong class="font-semibold text-slate-900 dark:text-white">2</strong> arXiv preprints</a></li>
-            <li class="lg:py-2 lg:first:pt-0 lg:last:pb-0"><a class="hover:text-slate-900 dark:hover:text-white" href="#Education">CGPA <strong class="font-semibold text-slate-900 dark:text-white">3.62</strong>/4.00, cum laude</a></li>
-            <li class="lg:py-2 lg:first:pt-0 lg:last:pb-0"><a class="hover:text-slate-900 dark:hover:text-white" href="#Education">OSUN exchange scholar, Bard College</a></li>
+          <ul
+            class="mt-6 flex flex-col gap-y-1.5 border-t border-slate-200 pt-4 text-sm text-slate-600 sm:flex-row sm:flex-wrap sm:gap-x-6 sm:gap-y-2 lg:col-span-5 lg:col-start-8 lg:row-start-2 lg:mt-0 lg:flex-col lg:flex-nowrap lg:gap-0 lg:divide-y lg:divide-slate-100 lg:rounded-2xl lg:border lg:bg-white lg:p-5 lg:shadow-sm xl:col-span-4 xl:col-start-9 dark:border-slate-800 dark:text-slate-400 lg:dark:divide-slate-800 lg:dark:bg-slate-900">
+            <li class="lg:py-2 lg:first:pt-0 lg:last:pb-0"><a class="hover:text-slate-900 dark:hover:text-white"
+                href="#Publications"><strong class="font-semibold text-slate-900 dark:text-white">3</strong>
+                peer-reviewed papers (IEEE ×2, Springer)</a></li>
+            <li class="lg:py-2 lg:first:pt-0 lg:last:pb-0"><a class="hover:text-slate-900 dark:hover:text-white"
+                href="#Publications"><strong class="font-semibold text-slate-900 dark:text-white">2</strong> arXiv
+                preprints</a></li>
+            <li class="lg:py-2 lg:first:pt-0 lg:last:pb-0"><a class="hover:text-slate-900 dark:hover:text-white"
+                href="#Education">CGPA <strong class="font-semibold text-slate-900 dark:text-white">3.62</strong>/4.00,
+                cum laude</a></li>
+            <li class="lg:py-2 lg:first:pt-0 lg:last:pb-0"><a class="hover:text-slate-900 dark:hover:text-white"
+                href="#Education">OSUN exchange scholar, Bard College</a></li>
           </ul>
         </div>
       </section>
@@ -385,25 +469,34 @@
             riverbank erosion in Bangladesh</h3>
           <ol class="mt-4 grid gap-3 md:grid-cols-3">
             <li class="card !p-4">
-              <p class="text-sm font-semibold text-slate-900 dark:text-white"><span class="mr-1.5 tabular-nums text-blue-700 dark:text-blue-400">1.</span>Optical imagery + spectral indices</p>
+              <p class="text-sm font-semibold text-slate-900 dark:text-white"><span
+                  class="mr-1.5 tabular-nums text-blue-700 dark:text-blue-400">1.</span>Optical imagery + spectral
+                indices</p>
               <p class="text-xs text-slate-500 dark:text-slate-400">2025 · IEEE ACDSA</p>
               <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Supervised change detection on
                 the Jamuna River in Google Earth Engine.</p>
-              <a href="#pub-acdsa" class="mt-2 inline-block text-xs font-medium text-blue-700 hover:underline dark:text-blue-400">Paper</a>
+              <a href="#pub-acdsa"
+                class="mt-2 inline-block text-xs font-medium text-blue-700 hover:underline dark:text-blue-400">Paper</a>
             </li>
             <li class="card !p-4">
-              <p class="text-sm font-semibold text-slate-900 dark:text-white"><span class="mr-1.5 tabular-nums text-blue-700 dark:text-blue-400">2.</span>SAR + self-supervised learning</p>
+              <p class="text-sm font-semibold text-slate-900 dark:text-white"><span
+                  class="mr-1.5 tabular-nums text-blue-700 dark:text-blue-400">2.</span>SAR + self-supervised learning
+              </p>
               <p class="text-xs text-slate-500 dark:text-slate-400">2025 · B.Sc. thesis</p>
               <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Label-free land/water
                 segmentation of Sentinel-1 time series with MAE and Mamba.</p>
-              <a href="#pub-thesis" class="mt-2 inline-block text-xs font-medium text-blue-700 hover:underline dark:text-blue-400">Thesis</a>
+              <a href="#pub-thesis"
+                class="mt-2 inline-block text-xs font-medium text-blue-700 hover:underline dark:text-blue-400">Thesis</a>
             </li>
             <li class="card !p-4">
-              <p class="text-sm font-semibold text-slate-900 dark:text-white"><span class="mr-1.5 tabular-nums text-blue-700 dark:text-blue-400">3.</span>Foundation models + noisy labels</p>
+              <p class="text-sm font-semibold text-slate-900 dark:text-white"><span
+                  class="mr-1.5 tabular-nums text-blue-700 dark:text-blue-400">3.</span>Foundation models + noisy labels
+              </p>
               <p class="text-xs text-slate-500 dark:text-slate-400">2026 · arXiv</p>
               <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">How much do pretrained
                 geospatial encoders help when the training labels are wrong?</p>
-              <a href="#pub-gfm" class="mt-2 inline-block text-xs font-medium text-blue-700 hover:underline dark:text-blue-400">Preprint</a>
+              <a href="#pub-gfm"
+                class="mt-2 inline-block text-xs font-medium text-blue-700 hover:underline dark:text-blue-400">Preprint</a>
             </li>
           </ol>
         </div>
@@ -459,48 +552,59 @@
         <p class="section-lead"><span class="me">Underlined</span> = me. Newest first within each group.</p>
 
         <!-- Preprints -->
-        <h3 class="mb-3 mt-8 text-xs font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-400">Preprints
+        <h3 class="mb-3 mt-8 text-xs font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-400">
+          Preprints
         </h3>
         <div class="space-y-4">
 
           <article id="pub-gfm" class="pub">
-            <img class="pub-img" src="images/web/gfm-benchmark.webp" alt="Satellite land-cover segmentation comparing clean boundaries with calibrated spatial label errors" loading="lazy">
+            <img class="pub-img" src="images/web/gfm-benchmark.webp"
+              alt="Satellite land-cover segmentation comparing clean boundaries with calibrated spatial label errors"
+              loading="lazy">
             <div class="min-w-0 flex-1">
               <h4 class="pub-title">Benchmarking Geospatial Foundation Models under Calibrated Label Errors</h4>
-              <p class="pub-authors">Mollah Md Saif<sup>*</sup>, <span class="me">Showrin Rahman</span><sup>*</sup>, Anindya
-                Majumder, Sowad Rahman, Md. Golam Rabiul Alam <span class="text-xs text-slate-500 dark:text-slate-400">(<sup>*</sup>equal
-                contribution)</span></p>
+              <p class="pub-authors">Mollah Md Saif<sup>*</sup>, <span class="me">Showrin Rahman</span><sup>*</sup>,
+                Anindya
+                Majumder, Sowad Rahman, Md. Golam Rabiul Alam <span
+                  class="text-xs text-slate-500 dark:text-slate-400">(<sup>*</sup>equal
+                  contribution)</span></p>
               <p class="pub-venue">arXiv:2611.30215, 2026</p>
               <div class="mt-2 flex flex-wrap items-center gap-2">
                 <span class="badge bg-rose-50 text-rose-700 dark:bg-rose-500/10 dark:text-rose-300">Preprint</span>
                 <span class="text-xs text-slate-500 dark:text-slate-400">cs.CV · Nov 2026</span>
               </div>
-              <p class="pub-tldr">A benchmark protocol for fine-tuning geospatial foundation models (GFMs) with imperfect
+              <p class="pub-tldr">A benchmark protocol for fine-tuning geospatial foundation models (GFMs) with
+                imperfect
                 labels: four spatially structured label-error types, calibrated to equal label mIoU, tested across
                 <strong>9 encoders, 6 decoder heads and 10 datasets</strong> with paired contrasts and a ±3-point
                 equivalence margin. Multispectral GFMs and an ImageNet ResNet-50 are statistically equivalent on about
                 half of the comparisons, and no choice of pretraining data makes an encoder consistently more robust.
               </p>
               <div class="mt-3 flex flex-wrap gap-2">
-                <a class="btn-sm" href="https://arxiv.org/abs/2611.30215" target="_blank" rel="noopener"><i class="ai ai-arxiv"></i> arXiv</a>
-                <a class="btn-sm" href="https://arxiv.org/pdf/2611.30215" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+                <a class="btn-sm" href="https://arxiv.org/abs/2611.30215" target="_blank" rel="noopener"><i
+                    class="ai ai-arxiv"></i> arXiv</a>
+                <a class="btn-sm" href="https://arxiv.org/pdf/2611.30215" target="_blank" rel="noopener"><i
+                    class="fas fa-file-pdf"></i> PDF</a>
                 <details class="open:basis-full">
                   <summary class="btn-sm cursor-pointer list-none"><i class="fas fa-quote-right"></i> BibTeX</summary>
-                  <div class="relative"><pre class="bib">@misc{saif2026benchmarking,
+                  <div class="relative">
+                    <pre class="bib">@misc{saif2026benchmarking,
   title         = {Benchmarking Geospatial Foundation Models under Calibrated Label Errors},
   author        = {Saif, Mollah Md and Rahman, Showrin and Majumder, Anindya and Rahman, Sowad and Alam, Md. Golam Rabiul},
   year          = {2026},
   eprint        = {2611.30215},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CV}
-}</pre><button class="copy-bib absolute right-2 top-2 rounded bg-slate-700 px-2 py-0.5 text-[11px] text-white hover:bg-slate-600">Copy</button></div>
+}</pre><button class="copy-bib absolute right-2 top-2 rounded bg-slate-700 px-2 py-0.5 text-[11px] text-white hover:bg-slate-600">Copy</button>
+                  </div>
                 </details>
               </div>
             </div>
           </article>
 
           <article id="pub-textdiffuser" class="pub">
-            <img class="pub-img" src="images/web/textdiffuser-rl.webp" alt="Text-to-image samples with rendered text from TextDiffuser-RL" loading="lazy">
+            <img class="pub-img" src="images/web/textdiffuser-rl.webp"
+              alt="Text-to-image samples with rendered text from TextDiffuser-RL" loading="lazy">
             <div class="min-w-0 flex-1">
               <h4 class="pub-title">TextDiffuser-RL: Efficient and Robust Text Layout Optimization for High-Fidelity
                 Text-to-Image Synthesis</h4>
@@ -516,18 +620,22 @@
                 runs <strong>42.29× faster than TextDiffuser-2</strong> and needs only 2 MB of CPU RAM for layout
                 inference.</p>
               <div class="mt-3 flex flex-wrap gap-2">
-                <a class="btn-sm" href="https://arxiv.org/abs/2505.19291" target="_blank" rel="noopener"><i class="ai ai-arxiv"></i> arXiv</a>
-                <a class="btn-sm" href="https://arxiv.org/pdf/2505.19291" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+                <a class="btn-sm" href="https://arxiv.org/abs/2505.19291" target="_blank" rel="noopener"><i
+                    class="ai ai-arxiv"></i> arXiv</a>
+                <a class="btn-sm" href="https://arxiv.org/pdf/2505.19291" target="_blank" rel="noopener"><i
+                    class="fas fa-file-pdf"></i> PDF</a>
                 <details class="open:basis-full">
                   <summary class="btn-sm cursor-pointer list-none"><i class="fas fa-quote-right"></i> BibTeX</summary>
-                  <div class="relative"><pre class="bib">@misc{rahman2025textdiffuserrl,
+                  <div class="relative">
+                    <pre class="bib">@misc{rahman2025textdiffuserrl,
   title         = {TextDiffuser-RL: Efficient and Robust Text Layout Optimization for High-Fidelity Text-to-Image Synthesis},
   author        = {Rahman, Kazi Mahathir and Rahman, Showrin and Srishty, Sharmin Sultana},
   year          = {2025},
   eprint        = {2505.19291},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CV}
-}</pre><button class="copy-bib absolute right-2 top-2 rounded bg-slate-700 px-2 py-0.5 text-[11px] text-white hover:bg-slate-600">Copy</button></div>
+}</pre><button class="copy-bib absolute right-2 top-2 rounded bg-slate-700 px-2 py-0.5 text-[11px] text-white hover:bg-slate-600">Copy</button>
+                  </div>
                 </details>
               </div>
             </div>
@@ -540,7 +648,9 @@
         <div class="space-y-4">
 
           <article id="pub-acdsa" class="pub">
-            <img class="pub-img" src="images/web/jamuna-riverbank.webp" alt="Overhead satellite view of the braided Jamuna River showing multi-temporal riverbank change contours" loading="lazy">
+            <img class="pub-img" src="images/web/jamuna-riverbank.webp"
+              alt="Overhead satellite view of the braided Jamuna River showing multi-temporal riverbank change contours"
+              loading="lazy">
             <div class="min-w-0 flex-1">
               <h4 class="pub-title">Riverbank Change Detection in the Jamuna River Basin, Bangladesh: A Remote Sensing
                 and Machine Learning Approach</h4>
@@ -550,32 +660,40 @@
                 Applications (ACDSA), Antalya, Türkiye, 2025</p>
               <div class="mt-2 flex flex-wrap items-center gap-2">
                 <span class="badge bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-300">Conference</span>
-                <span class="badge bg-amber-50 text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">Oral presentation</span>
+                <span class="badge bg-amber-50 text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">Oral
+                  presentation</span>
               </div>
               <p class="pub-tldr">A multi-temporal change detection study of the Jamuna River that combines Sentinel-2
                 multispectral imagery, spectral indices (NDWI, NDVI) and supervised classifiers in Google Earth Engine
                 to track how the riverbanks move over time.</p>
               <div class="mt-3 flex flex-wrap gap-2">
-                <a class="btn-sm" href="https://ieeexplore.ieee.org/document/11166394" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> IEEE Xplore</a>
-                <a class="btn-sm" href="https://youtu.be/QiMkLhXontk" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> Talk</a>
-                <a class="btn-sm" href="images/1072.png" target="_blank" rel="noopener"><i class="fas fa-certificate"></i> Presentation certificate</a>
+                <a class="btn-sm" href="https://ieeexplore.ieee.org/document/11166394" target="_blank" rel="noopener"><i
+                    class="fas fa-external-link-alt"></i> IEEE Xplore</a>
+                <a class="btn-sm" href="https://youtu.be/QiMkLhXontk" target="_blank" rel="noopener"><i
+                    class="fab fa-youtube"></i> Talk</a>
+                <a class="btn-sm" href="images/1072.png" target="_blank" rel="noopener"><i
+                    class="fas fa-certificate"></i> Presentation certificate</a>
                 <details class="open:basis-full">
                   <summary class="btn-sm cursor-pointer list-none"><i class="fas fa-quote-right"></i> BibTeX</summary>
-                  <div class="relative"><pre class="bib">@inproceedings{rahman2025jamuna,
+                  <div class="relative">
+                    <pre class="bib">@inproceedings{rahman2025jamuna,
   title     = {Riverbank Change Detection in the Jamuna River Basin, Bangladesh: A Remote Sensing and Machine Learning Approach},
   author    = {Rahman, Sowad and Rahman, Showrin and Jawad, M. and Foysal, M. and Hossain, M.},
   booktitle = {2025 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA)},
   address   = {Antalya, T{\"u}rkiye},
   publisher = {IEEE},
   year      = {2025}
-}</pre><button class="copy-bib absolute right-2 top-2 rounded bg-slate-700 px-2 py-0.5 text-[11px] text-white hover:bg-slate-600">Copy</button></div>
+}</pre><button class="copy-bib absolute right-2 top-2 rounded bg-slate-700 px-2 py-0.5 text-[11px] text-white hover:bg-slate-600">Copy</button>
+                  </div>
                 </details>
               </div>
             </div>
           </article>
 
           <article id="pub-msfaa" class="pub">
-            <img class="pub-img" src="images/web/msfaa-deblur.webp" alt="Split comparison showing motion-blurred street scene on the left restored to sharp detail on the right" loading="lazy">
+            <img class="pub-img" src="images/web/msfaa-deblur.webp"
+              alt="Split comparison showing motion-blurred street scene on the left restored to sharp detail on the right"
+              loading="lazy">
             <div class="min-w-0 flex-1">
               <h4 class="pub-title">Multi-Scale Feature Fusion with Adaptive Attention for Robust Image Deblurring</h4>
               <p class="pub-authors">Sowad Rahman, <span class="me">Showrin Rahman</span>, Kyung Seo Kim, Md. Tanvir
@@ -587,16 +705,20 @@
                 <span class="text-xs text-slate-500 dark:text-slate-400">pp. 1–5</span>
               </div>
               <p class="pub-tldr">Proposes MSFAA, which weighs multi-scale features by local blur, and a Context-Aware
-                Feature Importance (CAFI) module that spends compute on the hardest regions. On spatially-varying blur it
+                Feature Importance (CAFI) module that spends compute on the hardest regions. On spatially-varying blur
+                it
                 improves quality by an average of <strong>+2.1 dB PSNR and +0.043 SSIM</strong> while cutting
                 computational complexity by 18% against leading approaches. Later extended to OCR pipelines for degraded
                 business documents.</p>
               <div class="mt-3 flex flex-wrap gap-2">
-                <a class="btn-sm" href="https://ieeexplore.ieee.org/document/11073437" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> IEEE Xplore</a>
-                <a class="btn-sm" href="https://doi.org/10.1109/EUROCON64445.2025.11073437" target="_blank" rel="noopener"><i class="ai ai-doi"></i> DOI</a>
+                <a class="btn-sm" href="https://ieeexplore.ieee.org/document/11073437" target="_blank" rel="noopener"><i
+                    class="fas fa-external-link-alt"></i> IEEE Xplore</a>
+                <a class="btn-sm" href="https://doi.org/10.1109/EUROCON64445.2025.11073437" target="_blank"
+                  rel="noopener"><i class="ai ai-doi"></i> DOI</a>
                 <details class="open:basis-full">
                   <summary class="btn-sm cursor-pointer list-none"><i class="fas fa-quote-right"></i> BibTeX</summary>
-                  <div class="relative"><pre class="bib">@inproceedings{rahman2025msfaa,
+                  <div class="relative">
+                    <pre class="bib">@inproceedings{rahman2025msfaa,
   title     = {Multi-Scale Feature Fusion with Adaptive Attention for Robust Image Deblurring},
   author    = {Rahman, Sowad and Rahman, Showrin and Kim, Kyung Seo and Jawad, Md. Tanvir},
   booktitle = {IEEE EUROCON 2025 - 21st International Conference on Smart Technologies},
@@ -604,14 +726,16 @@
   pages     = {1--5},
   year      = {2025},
   doi       = {10.1109/EUROCON64445.2025.11073437}
-}</pre><button class="copy-bib absolute right-2 top-2 rounded bg-slate-700 px-2 py-0.5 text-[11px] text-white hover:bg-slate-600">Copy</button></div>
+}</pre><button class="copy-bib absolute right-2 top-2 rounded bg-slate-700 px-2 py-0.5 text-[11px] text-white hover:bg-slate-600">Copy</button>
+                  </div>
                 </details>
               </div>
             </div>
           </article>
 
           <article id="pub-twig" class="pub">
-            <img class="pub-img" src="images/web/twig.webp" alt="Original images next to TWIG generated images" loading="lazy">
+            <img class="pub-img" src="images/web/twig.webp" alt="Original images next to TWIG generated images"
+              loading="lazy">
             <div class="min-w-0 flex-1">
               <h4 class="pub-title">TWIG: Two-Step Image Generation Using Segmentation Masks as an Intermediary in
                 Diffusion Models to Prevent Copyright Infringement</h4>
@@ -620,19 +744,24 @@
               <p class="pub-venue">Privacy and Identity Management, IFIP Advances in Information and Communication
                 Technology, vol. 705, Springer</p>
               <div class="mt-2 flex flex-wrap items-center gap-2">
-                <span class="badge bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">Book chapter</span>
+                <span class="badge bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">Book
+                  chapter</span>
                 <span class="text-xs text-slate-500 dark:text-slate-400">Springer IFIP AICT, vol. 705</span>
               </div>
-              <p class="pub-tldr">Generates a segmentation mask from the prompt first, then the image conditioned on that
+              <p class="pub-tldr">Generates a segmentation mask from the prompt first, then the image conditioned on
+                that
                 mask. Images with the same segmentation mask as a source are more likely to be flagged as copies, so
                 steering the mask keeps the output away from copyrighted sources without retraining the diffusion
                 model.</p>
               <div class="mt-3 flex flex-wrap gap-2">
-                <a class="btn-sm" href="https://link.springer.com/chapter/10.1007/978-3-031-91054-8_4" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Springer</a>
-                <a class="btn-sm" href="https://arxiv.org/abs/2504.14933" target="_blank" rel="noopener"><i class="ai ai-arxiv"></i> arXiv</a>
+                <a class="btn-sm" href="https://link.springer.com/chapter/10.1007/978-3-031-91054-8_4" target="_blank"
+                  rel="noopener"><i class="fas fa-external-link-alt"></i> Springer</a>
+                <a class="btn-sm" href="https://arxiv.org/abs/2504.14933" target="_blank" rel="noopener"><i
+                    class="ai ai-arxiv"></i> arXiv</a>
                 <details class="open:basis-full">
                   <summary class="btn-sm cursor-pointer list-none"><i class="fas fa-quote-right"></i> BibTeX</summary>
-                  <div class="relative"><pre class="bib">@inproceedings{rakib2025twig,
+                  <div class="relative">
+                    <pre class="bib">@inproceedings{rakib2025twig,
   title     = {TWIG: Two-Step Image Generation Using Segmentation Masks as an Intermediary in Diffusion Models to Prevent Copyright Infringement},
   author    = {Rakib, Mazharul Islam and Rahman, Showrin and Mondal, Joyanta Jyoti and Xiao, Xi and Lewis, David and Mileo, Alessandra and Manab, Meem Arafat},
   booktitle = {Privacy and Identity Management},
@@ -641,7 +770,8 @@
   publisher = {Springer},
   year      = {2025},
   doi       = {10.1007/978-3-031-91054-8_4}
-}</pre><button class="copy-bib absolute right-2 top-2 rounded bg-slate-700 px-2 py-0.5 text-[11px] text-white hover:bg-slate-600">Copy</button></div>
+}</pre><button class="copy-bib absolute right-2 top-2 rounded bg-slate-700 px-2 py-0.5 text-[11px] text-white hover:bg-slate-600">Copy</button>
+                  </div>
                 </details>
               </div>
             </div>
@@ -670,7 +800,8 @@
                 segmentation</span>
             </div>
             <div class="mt-3 flex flex-wrap gap-2">
-              <a class="btn-sm" href="https://dspace.bracu.ac.bd/items/0081bc86-f798-44d0-9bca-08989389886f" target="_blank" rel="noopener"><i class="fas fa-university"></i> BRAC University repository</a>
+              <a class="btn-sm" href="https://dspace.bracu.ac.bd/items/0081bc86-f798-44d0-9bca-08989389886f"
+                target="_blank" rel="noopener"><i class="fas fa-university"></i> BRAC University repository</a>
             </div>
           </div>
         </article>
@@ -695,7 +826,8 @@
                   <span class="text-xs text-slate-500 dark:text-slate-400 tabular-nums">Feb 2026 – Present</span>
                 </div>
               </div>
-              <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
+              <ul
+                class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
                 <li><strong>Elantique</strong> (ongoing): designing a nine-stage multi-agent generative pipeline for
                   apparel design, with a rule-based verification layer that enforces cultural and structural garment
                   constraints. Now integrating a pretrained <strong>diffusion-based virtual try-on</strong> model
@@ -705,9 +837,12 @@
                   modules, timed mock exams and PDF feedback reports.</li>
                 <li>Cut the response latency of an internal LangChain RAG assistant by <strong>50%</strong> (about 60 s
                   to 30 s) by reworking retrieval, chunking and orchestration. Added Google Drive and Calendar
-                  integration with automatic index sync, context-isolated conversations and source-grounded answers.</li>
-                <li>Contributed to <a class="link" href="https://www.agrogpt.app/" target="_blank" rel="noopener"><strong>AgroGPT</strong></a>,
-                  ACI's AI agriculture platform for Bangladeshi farmers: leaf-image crop disease detection, specialist AI
+                  integration with automatic index sync, context-isolated conversations and source-grounded answers.
+                </li>
+                <li>Contributed to <a class="link" href="https://www.agrogpt.app/" target="_blank"
+                    rel="noopener"><strong>AgroGPT</strong></a>,
+                  ACI's AI agriculture platform for Bangladeshi farmers: leaf-image crop disease detection, specialist
+                  AI
                   assistants, Bengali voice chat, and weather and market-price insights.</li>
               </ul>
             </div>
@@ -719,23 +854,28 @@
               <div class="flex flex-wrap items-start justify-between gap-2">
                 <div>
                   <h3 class="font-semibold text-slate-900 dark:text-white">Research Collaborator (R&amp;D)</h3>
-                  <p class="text-sm text-slate-600 dark:text-slate-400">276 Holdings Co., Ltd. · AI &amp; Data Division ·
+                  <p class="text-sm text-slate-600 dark:text-slate-400">276 Holdings Co., Ltd. · AI &amp; Data Division
+                    ·
                     Seoul, South Korea (remote)</p>
                 </div>
                 <div class="flex flex-col items-end gap-1">
-                  <span class="badge bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">Research</span>
+                  <span
+                    class="badge bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">Research</span>
                   <span class="text-xs text-slate-500 dark:text-slate-400 tabular-nums">Jul 2025 – Dec 2025</span>
                 </div>
               </div>
-              <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
-                <li>Contributed to an industry R&amp;D project in <strong>computer vision</strong> and <strong>intelligent
+              <ul
+                class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
+                <li>Contributed to an industry R&amp;D project in <strong>computer vision</strong> and
+                  <strong>intelligent
                     document processing (IDP)</strong> for FlowPay, building OCR pipelines with EasyOCR and Tesseract
                   and document-specific preprocessing.</li>
                 <li>Improved recognition accuracy on degraded business documents with <strong>MSFAA-based
                     deblurring</strong>, extending my <a class="link" href="#pub-msfaa">IEEE EUROCON 2025</a> work, and
                   ran systematic experimental evaluation and prototyping.</li>
               </ul>
-              <div class="mt-3"><a class="btn-sm" href="images/Korea.png" target="_blank" rel="noopener"><i class="fas fa-certificate"></i> Certificate of R&amp;D Collaboration</a></div>
+              <div class="mt-3"><a class="btn-sm" href="images/Korea.png" target="_blank" rel="noopener"><i
+                    class="fas fa-certificate"></i> Certificate of R&amp;D Collaboration</a></div>
             </div>
           </li>
 
@@ -744,7 +884,8 @@
             <div class="card">
               <div class="flex flex-wrap items-start justify-between gap-2">
                 <div>
-                  <h3 class="font-semibold text-slate-900 dark:text-white">Associate AI Engineer <span class="font-normal text-slate-500 dark:text-slate-400">(previously AI Intern)</span></h3>
+                  <h3 class="font-semibold text-slate-900 dark:text-white">Associate AI Engineer <span
+                      class="font-normal text-slate-500 dark:text-slate-400">(previously AI Intern)</span></h3>
                   <p class="text-sm text-slate-600 dark:text-slate-400">Ontik Technology · Dhaka, Bangladesh</p>
                 </div>
                 <div class="flex flex-col items-end gap-1">
@@ -752,7 +893,8 @@
                   <span class="text-xs text-slate-500 dark:text-slate-400 tabular-nums">Jul 2025 – Feb 2026</span>
                 </div>
               </div>
-              <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
+              <ul
+                class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
                 <li>Designed a retrieval-augmented conversational system (<strong>EzeeChat</strong>) using vector-based
                   semantic search (pgvector) over unstructured institutional data, deployed for the University of
                   Toronto.</li>
@@ -761,7 +903,8 @@
                 <li>Developed a multi-agent reasoning system (<strong>Properta</strong>) coupling LLM-based inference
                   with structured data retrieval for property valuation and market analysis.</li>
               </ul>
-              <div class="mt-3"><a class="btn-sm" href="Internship Certificate- Showrin Rahman.pdf" target="_blank" rel="noopener"><i class="fas fa-certificate"></i> Internship certificate</a></div>
+              <div class="mt-3"><a class="btn-sm" href="Internship Certificate- Showrin Rahman.pdf" target="_blank"
+                  rel="noopener"><i class="fas fa-certificate"></i> Internship certificate</a></div>
             </div>
           </li>
 
@@ -770,18 +913,22 @@
             <div class="card">
               <div class="flex flex-wrap items-start justify-between gap-2">
                 <div>
-                  <h3 class="font-semibold text-slate-900 dark:text-white">Coding Instructor <span class="font-normal text-slate-500 dark:text-slate-400">(part-time, remote)</span></h3>
+                  <h3 class="font-semibold text-slate-900 dark:text-white">Coding Instructor <span
+                      class="font-normal text-slate-500 dark:text-slate-400">(part-time, remote)</span></h3>
                   <p class="text-sm text-slate-600 dark:text-slate-400">Dreamers Academy · Dhaka, Bangladesh</p>
                 </div>
                 <div class="flex flex-col items-end gap-1">
-                  <span class="badge bg-amber-50 text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">Teaching</span>
+                  <span
+                    class="badge bg-amber-50 text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">Teaching</span>
                   <span class="text-xs text-slate-500 dark:text-slate-400 tabular-nums">Dec 2024 – Jul 2025</span>
                 </div>
               </div>
-              <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
+              <ul
+                class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
                 <li>Taught 100+ students beginner-level Python, JavaScript, HTML, and CSS.</li>
               </ul>
-              <div class="mt-3"><a class="btn-sm" href="Ms. Showrin.pdf" target="_blank" rel="noopener"><i class="fas fa-certificate"></i> Certificate</a></div>
+              <div class="mt-3"><a class="btn-sm" href="Ms. Showrin.pdf" target="_blank" rel="noopener"><i
+                    class="fas fa-certificate"></i> Certificate</a></div>
             </div>
           </li>
 
@@ -799,10 +946,13 @@
                   <span class="text-xs text-slate-500 dark:text-slate-400 tabular-nums">Jun 2024 – Dec 2024</span>
                 </div>
               </div>
-              <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
-                <li>Ran QA for front-end and design deliverables and tracked issues and workflows with Jira and Git.</li>
+              <ul
+                class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
+                <li>Ran QA for front-end and design deliverables and tracked issues and workflows with Jira and Git.
+                </li>
               </ul>
-              <div class="mt-3"><a class="btn-sm" href="Sysonex - Experience Certificate (Showrin Rahman).pdf" target="_blank" rel="noopener"><i class="fas fa-certificate"></i> Certificate</a></div>
+              <div class="mt-3"><a class="btn-sm" href="Sysonex - Experience Certificate (Showrin Rahman).pdf"
+                  target="_blank" rel="noopener"><i class="fas fa-certificate"></i> Certificate</a></div>
             </div>
           </li>
         </ol>
@@ -817,7 +967,9 @@
         <div class="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
 
           <article class="card flex flex-col !p-0 overflow-hidden">
-            <img src="images/web/coastline-defenders.webp" alt="Coastline Defenders poster: Jamuna riverbank erosion forecasting" class="h-44 w-full object-cover object-top" loading="lazy">
+            <img src="images/web/coastline-defenders.webp"
+              alt="Coastline Defenders poster: Jamuna riverbank erosion forecasting"
+              class="h-44 w-full object-cover object-top" loading="lazy">
             <div class="flex flex-1 flex-col p-5">
               <h3 class="font-semibold text-slate-900 dark:text-white">Coastline Defenders: Riverbank Erosion
                 Forecasting</h3>
@@ -831,7 +983,8 @@
           </article>
 
           <article class="card flex flex-col !p-0 overflow-hidden">
-            <img src="images/web/eurosat.webp" alt="Mosaic of EuroSAT satellite image patches" class="h-44 w-full object-cover" loading="lazy">
+            <img src="images/web/eurosat.webp" alt="Mosaic of EuroSAT satellite image patches"
+              class="h-44 w-full object-cover" loading="lazy">
             <div class="flex flex-1 flex-col p-5">
               <h3 class="font-semibold text-slate-900 dark:text-white">Multispectral Land-Cover Classification
                 (EuroSAT)</h3>
@@ -839,12 +992,14 @@
               <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">CNN-based multi-class
                 classifier on 13-band EuroSAT multispectral imagery to detect land-cover patterns and ecological
                 variation at scale.</p>
-              <a class="mt-3 text-sm link" href="https://github.com/showrin20/BracU_Courses/tree/main/CSE424/Task4" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+              <a class="mt-3 text-sm link" href="https://github.com/showrin20/BracU_Courses/tree/main/CSE424/Task4"
+                target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
             </div>
           </article>
 
           <article class="card flex flex-col !p-0 overflow-hidden">
-            <img src="images/web/crisiscrew.webp" alt="CrisisCrew community disaster response poster" class="h-44 w-full object-cover" loading="lazy">
+            <img src="images/web/crisiscrew.webp" alt="CrisisCrew community disaster response poster"
+              class="h-44 w-full object-cover" loading="lazy">
             <div class="flex flex-1 flex-col p-5">
               <h3 class="font-semibold text-slate-900 dark:text-white">CrisisCrew: Fire Safety &amp; Disaster
                 Management</h3>
@@ -854,41 +1009,52 @@
                 response network for fire hazards in Bangladesh that combines IoT sensing, GIS mapping and AI so trained
                 local responders can act faster, covering preparedness, response, recovery and mitigation. Started
                 during my exchange semester at Bard College.</p>
-              <a class="mt-3 text-sm link" href="https://github.com/showrin20/CrisisCrew30" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+              <a class="mt-3 text-sm link" href="https://github.com/showrin20/CrisisCrew30" target="_blank"
+                rel="noopener"><i class="fab fa-github"></i> Code</a>
             </div>
           </article>
 
           <article class="card flex flex-col !p-0 overflow-hidden">
-            <img src="images/web/mangoscan.webp" alt="MangoScan web demo" class="h-44 w-full object-cover object-top" loading="lazy">
+            <img src="images/web/mangoscan.webp" alt="MangoScan web demo" class="h-44 w-full object-cover object-top"
+              loading="lazy">
             <div class="flex flex-1 flex-col p-5">
               <h3 class="font-semibold text-slate-900 dark:text-white">MangoScan: Fine-Grained Image Classification</h3>
-              <div class="mt-1.5 flex flex-wrap gap-1.5"><span class="chip chip-blue">Transfer learning · PyTorch</span><span class="chip">95.05% accuracy</span></div>
+              <div class="mt-1.5 flex flex-wrap gap-1.5"><span class="chip chip-blue">Transfer learning ·
+                  PyTorch</span><span class="chip">95.05% accuracy</span></div>
               <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">Fine-grained classifier
                 for 10 Bangladeshi mango varieties using PyTorch transfer learning, with a Streamlit demo.</p>
-              <a class="mt-3 text-sm link" href="https://github.com/showrin20/MangoScan" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+              <a class="mt-3 text-sm link" href="https://github.com/showrin20/MangoScan" target="_blank"
+                rel="noopener"><i class="fab fa-github"></i> Code</a>
             </div>
           </article>
 
           <article class="card flex flex-col !p-0 overflow-hidden">
-            <img src="images/web/llm-resource-tracker.webp" alt="LLM Resource Tracker extension showing energy and water use" class="h-44 w-full object-cover object-top" loading="lazy">
+            <img src="images/web/llm-resource-tracker.webp"
+              alt="LLM Resource Tracker extension showing energy and water use"
+              class="h-44 w-full object-cover object-top" loading="lazy">
             <div class="flex flex-1 flex-col p-5">
               <h3 class="font-semibold text-slate-900 dark:text-white">LLM Resource Tracker</h3>
-              <div class="mt-1.5 flex flex-wrap gap-1.5"><span class="chip chip-blue">Sustainable AI</span><span class="chip">Browser extension</span></div>
+              <div class="mt-1.5 flex flex-wrap gap-1.5"><span class="chip chip-blue">Sustainable AI</span><span
+                  class="chip">Browser extension</span></div>
               <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">Privacy-first browser
                 extension that estimates the token, energy and water use of LLM sessions on-device, for ChatGPT, Claude
                 and Gemini.</p>
-              <a class="mt-3 text-sm link" href="https://github.com/showrin20/LLM-Resource-Tracker" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+              <a class="mt-3 text-sm link" href="https://github.com/showrin20/LLM-Resource-Tracker" target="_blank"
+                rel="noopener"><i class="fab fa-github"></i> Code</a>
             </div>
           </article>
 
           <article class="card flex flex-col !p-0 overflow-hidden">
-            <img src="images/web/bilstm-pos.webp" alt="BiLSTM tagger evaluation metrics" class="h-44 w-full bg-white object-contain" loading="lazy">
+            <img src="images/web/bilstm-pos.webp" alt="BiLSTM tagger evaluation metrics"
+              class="h-44 w-full bg-white object-contain" loading="lazy">
             <div class="flex flex-1 flex-col p-5">
               <h3 class="font-semibold text-slate-900 dark:text-white">BiLSTM Part-of-Speech Tagger</h3>
-              <div class="mt-1.5 flex flex-wrap gap-1.5"><span class="chip chip-blue">NLP · Sequence modeling</span><span class="chip">97% accuracy</span></div>
+              <div class="mt-1.5 flex flex-wrap gap-1.5"><span class="chip chip-blue">NLP · Sequence
+                  modeling</span><span class="chip">97% accuracy</span></div>
               <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">Bidirectional LSTM for
                 token-level part-of-speech tagging on the POS 1 dataset.</p>
-              <a class="mt-3 text-sm link" href="https://github.com/showrin20/BracU_Courses/tree/main/CSE440" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+              <a class="mt-3 text-sm link" href="https://github.com/showrin20/BracU_Courses/tree/main/CSE440"
+                target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
             </div>
           </article>
         </div>
@@ -897,43 +1063,55 @@
         <div class="grid gap-4 sm:grid-cols-2">
 
           <article class="card flex gap-4 !p-4">
-            <img src="images/web/elantique.webp" alt="Elantique landing page" class="h-20 w-28 flex-none rounded-lg object-cover object-top" loading="lazy">
+            <img src="images/web/elantique.webp" alt="Elantique landing page"
+              class="h-20 w-28 flex-none rounded-lg object-cover object-top" loading="lazy">
             <div class="min-w-0">
               <h4 class="text-sm font-semibold text-slate-900 dark:text-white">Elantique</h4>
               <p class="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Sketch-to-virtual-fit fashion
                 design: turns an idea into fabric and apparel designs with a virtual fitting room and a 24-look runway
                 archive.</p>
-              <a class="mt-1 inline-block text-xs link" href="https://elantique.aibrigade.org/" target="_blank" rel="noopener">Live site</a>
+              <a class="mt-1 inline-block text-xs link" href="https://elantique.aibrigade.org/" target="_blank"
+                rel="noopener">Live site</a>
             </div>
           </article>
 
           <article class="card flex gap-4 !p-4">
-            <img src="images/web/gobroaad.webp" alt="gobroaad landing page" class="h-20 w-28 flex-none rounded-lg object-cover object-top" loading="lazy">
+            <img src="images/web/gobroaad.webp" alt="gobroaad landing page"
+              class="h-20 w-28 flex-none rounded-lg object-cover object-top" loading="lazy">
             <div class="min-w-0">
               <h4 class="text-sm font-semibold text-slate-900 dark:text-white">gobroaad</h4>
-              <p class="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">IELTS practice platform with 100+ users:
+              <p class="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">IELTS practice platform with
+                100+ users:
                 full mock tests, AI feedback on answers, an AI speaking examiner and a 15-minute diagnostic.</p>
-              <a class="mt-1 inline-block text-xs link" href="https://www.gobroaad.com/" target="_blank" rel="noopener">Live site</a>
+              <a class="mt-1 inline-block text-xs link" href="https://www.gobroaad.com/" target="_blank"
+                rel="noopener">Live site</a>
             </div>
           </article>
 
           <article class="card flex gap-4 !p-4">
-            <img src="images/web/crisiscrewbot.webp" alt="CrisisCrewBot interface" class="h-20 w-28 flex-none rounded-lg object-cover object-top" loading="lazy">
+            <img src="images/web/crisiscrewbot.webp" alt="CrisisCrewBot interface"
+              class="h-20 w-28 flex-none rounded-lg object-cover object-top" loading="lazy">
             <div class="min-w-0">
               <h4 class="text-sm font-semibold text-slate-900 dark:text-white">CrisisCrewBot</h4>
-              <p class="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">AI-powered fire emergency data
+              <p class="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">AI-powered fire emergency
+                data
                 collection for Dhaka, using Gemini and real-time Google Sheets reporting.</p>
-              <span class="mt-1 inline-flex gap-3 text-xs"><a class="link" href="https://github.com/showrin20/crisiscrew-bot" target="_blank" rel="noopener">Code</a><a class="link" href="https://crisiscrew-bot.vercel.app/" target="_blank" rel="noopener">Demo</a></span>
+              <span class="mt-1 inline-flex gap-3 text-xs"><a class="link"
+                  href="https://github.com/showrin20/crisiscrew-bot" target="_blank" rel="noopener">Code</a><a
+                  class="link" href="https://crisiscrew-bot.vercel.app/" target="_blank" rel="noopener">Demo</a></span>
             </div>
           </article>
 
           <article class="card flex gap-4 !p-4">
-            <img src="images/web/thesisconnect.webp" alt="ThesisConnect logo" class="h-20 w-28 flex-none rounded-lg bg-slate-50 object-contain dark:bg-slate-800" loading="lazy">
+            <img src="images/web/thesisconnect.webp" alt="ThesisConnect logo"
+              class="h-20 w-28 flex-none rounded-lg bg-slate-50 object-contain dark:bg-slate-800" loading="lazy">
             <div class="min-w-0">
               <h4 class="text-sm font-semibold text-slate-900 dark:text-white">ThesisConnect</h4>
               <p class="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Platform for thesis
                 management, research sharing and scholarly communication (React, Node.js, Express, MongoDB).</p>
-              <span class="mt-1 inline-flex gap-3 text-xs"><a class="link" href="https://github.com/showrin20/ThesisConnect" target="_blank" rel="noopener">Code</a><a class="link" href="https://thesis-connect.vercel.app/" target="_blank" rel="noopener">Demo</a></span>
+              <span class="mt-1 inline-flex gap-3 text-xs"><a class="link"
+                  href="https://github.com/showrin20/ThesisConnect" target="_blank" rel="noopener">Code</a><a
+                  class="link" href="https://thesis-connect.vercel.app/" target="_blank" rel="noopener">Demo</a></span>
             </div>
           </article>
         </div>
@@ -942,19 +1120,26 @@
         <div class="grid gap-4">
 
           <article class="card flex gap-4 !p-4">
-            <img src="images/web/skywriter.webp" alt="Skywriter hand-tracked typing game illustration" class="h-20 w-28 flex-none rounded-lg object-cover sm:h-24 sm:w-32" loading="lazy">
-            <div class="min-w-0">
-              <h4 class="text-sm font-semibold text-slate-900 dark:text-white">Skywriter</h4>
-              <div class="mt-1 flex flex-wrap gap-1.5">
-                <span class="chip chip-blue">Computer vision · Hand tracking</span>
-                <span class="chip">Browser game</span>
+            <img src="images/web/skywriter.webp" alt="Skywriter hand-tracked typing game illustration"
+              class="h-20 w-28 flex-none rounded-lg object-cover sm:h-24 sm:w-32" loading="lazy">
+            <article class="card flex flex-col gap-4 !p-4 sm:flex-row sm:items-center">
+              <img src="images/web/skywriter.webp"
+                alt="Skywriter hand-tracked typing game screenshot showing a tracked hand pinching a letter key"
+                class="aspect-video w-full flex-none rounded-lg border border-slate-200 object-cover sm:h-28 sm:w-48 dark:border-slate-700"
+                loading="lazy">
+              <div class="min-w-0">
+                <h4 class="text-sm font-semibold text-slate-900 dark:text-white">Skywriter</h4>
+                <div class="mt-1 flex flex-wrap gap-1.5">
+                  <span class="chip chip-blue">Computer vision · Hand tracking</span>
+                  <span class="chip">Browser game</span>
+                </div>
+                <p class="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">A hand-tracked typing game
+                  where you type on thin air—pinch falling words out of the sky using on-device webcam hand tracking,
+                  solo or with a friend.</p>
+                <a class="mt-1.5 inline-block text-xs link" href="https://skywriter-self.vercel.app/" target="_blank"
+                  rel="noopener">Play live</a>
               </div>
-              <p class="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">A hand-tracked typing game
-                where you type on thin air—pinch falling words out of the sky using on-device webcam hand tracking,
-                solo or with a friend.</p>
-              <a class="mt-1.5 inline-block text-xs link" href="https://skywriter-self.vercel.app/" target="_blank" rel="noopener">Play live</a>
-            </div>
-          </article>
+            </article>
         </div>
       </section>
 
@@ -978,17 +1163,22 @@
               <span class="chip chip-blue">Vice Chancellor's List ×1</span>
             </div>
             <p class="mt-3 text-sm text-slate-700 dark:text-slate-300"><span class="font-medium">Thesis:</span>
-              <a class="link" href="#pub-thesis">MAMT: Masked Autoencoder and Mamba-Based Self-Supervised Segmentation of
-                SAR Imagery for Riverbank Erosion Detection</a></p>
+              <a class="link" href="#pub-thesis">MAMT: Masked Autoencoder and Mamba-Based Self-Supervised Segmentation
+                of
+                SAR Imagery for Riverbank Erosion Detection</a>
+            </p>
             <details class="group mt-3">
-              <summary class="inline-flex cursor-pointer list-none items-center gap-1.5 text-sm font-medium text-slate-600 dark:text-slate-400">
-                <i class="fas fa-chevron-right text-[10px] transition-transform group-open:rotate-90"></i> Relevant coursework
+              <summary
+                class="inline-flex cursor-pointer list-none items-center gap-1.5 text-sm font-medium text-slate-600 dark:text-slate-400">
+                <i class="fas fa-chevron-right text-[10px] transition-transform group-open:rotate-90"></i> Relevant
+                coursework
               </summary>
               <div class="mt-2 flex flex-wrap gap-1.5">
                 <span class="chip">Artificial Intelligence</span><span class="chip">Pattern Recognition</span><span
                   class="chip">Computer Vision</span><span class="chip">Natural Language Processing</span><span
                   class="chip">Data Structures &amp; Algorithms</span><span class="chip">Numerical Methods</span><span
-                  class="chip">Parallel, Distributed &amp; High-Performance Computing</span><span class="chip">Simulation
+                  class="chip">Parallel, Distributed &amp; High-Performance Computing</span><span
+                  class="chip">Simulation
                   &amp; Modeling</span><span class="chip">Automata &amp; Computability</span><span class="chip">Computer
                   Graphics</span><span class="chip">Database Systems</span><span class="chip">Operating
                   Systems</span><span class="chip">Computer Architecture</span><span class="chip">Data
@@ -1000,9 +1190,11 @@
           <article class="card">
             <div class="flex flex-wrap items-start justify-between gap-2">
               <div>
-                <h3 class="font-semibold text-slate-900 dark:text-white">Bard College, Annandale-on-Hudson, New York, USA
+                <h3 class="font-semibold text-slate-900 dark:text-white">Bard College, Annandale-on-Hudson, New York,
+                  USA
                 </h3>
-                <p class="text-sm text-slate-600 dark:text-slate-400">OSUN Undergraduate Student Mobility Exchange, Spring
+                <p class="text-sm text-slate-600 dark:text-slate-400">OSUN Undergraduate Student Mobility Exchange,
+                  Spring
                   2024</p>
               </div>
               <span class="text-xs text-slate-500 dark:text-slate-400 tabular-nums">Jan 2024 – May 2024</span>
@@ -1010,7 +1202,8 @@
             <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">Fully funded semester through the
               OSUN Undergraduate Mobility Programme for sustainability and climate. Alongside my courses I worked on
               <strong>CrisisCrew</strong>, a disaster resilience project, and took part in the TMI Project and the Bard
-              Office of Sustainability.</p>
+              Office of Sustainability.
+            </p>
           </article>
 
           <article class="card">
@@ -1029,15 +1222,18 @@
         <div class="grid gap-4 sm:grid-cols-2">
           <article class="card">
             <h4 class="font-semibold text-slate-900 dark:text-white">BRACU Mongol Tori</h4>
-            <p class="text-sm text-slate-500 dark:text-slate-400">Senior I · <span class="tabular-nums">Feb 2022 – Dec 2023</span></p>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Senior I · <span class="tabular-nums">Feb 2022 – Dec
+                2023</span></p>
             <p class="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">Built an offline rover mapping
               system with OpenStreetMap that gave a 20% efficiency gain, using OpenCV, YOLOv5, Roboflow and Kaggle
               datasets, and built the frontend of the team website.</p>
           </article>
           <article class="card">
             <h4 class="font-semibold text-slate-900 dark:text-white">Robotics Club of BRAC University (ROBU)</h4>
-            <p class="text-sm text-slate-500 dark:text-slate-400">Secretary · <span class="tabular-nums">Jan 2024 – Jun 2024</span></p>
-            <p class="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">Panelist in the 40-member Research
+            <p class="text-sm text-slate-500 dark:text-slate-400">Secretary · <span class="tabular-nums">Jan 2024 – Jun
+                2024</span></p>
+            <p class="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">Panelist in the 40-member
+              Research
               and Project Management department. Managed the flagship Basics of Robotics course with Arduino and
               developed 5+ projects using ROS and OpenCV.</p>
           </article>
@@ -1050,7 +1246,8 @@
 
         <ul class="mt-6 grid gap-4 md:grid-cols-2">
           <li class="card flex gap-4 !p-4">
-            <span class="award-icon bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-300"><i class="fas fa-medal"></i></span>
+            <span class="award-icon bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-300"><i
+                class="fas fa-medal"></i></span>
             <div class="min-w-0">
               <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Dean's List (2×) and Vice Chancellor's
                 List (1×)</h3>
@@ -1060,7 +1257,8 @@
             </div>
           </li>
           <li class="card flex gap-4 !p-4">
-            <span class="award-icon bg-teal-50 text-teal-700 dark:bg-teal-500/10 dark:text-teal-300"><i class="fas fa-globe-americas"></i></span>
+            <span class="award-icon bg-teal-50 text-teal-700 dark:bg-teal-500/10 dark:text-teal-300"><i
+                class="fas fa-globe-americas"></i></span>
             <div class="min-w-0">
               <h3 class="text-sm font-semibold text-slate-900 dark:text-white">OSUN Undergraduate Mobility Scholarship
               </h3>
@@ -1071,7 +1269,8 @@
             </div>
           </li>
           <li class="card flex gap-4 !p-4">
-            <img class="award-thumb object-top" src="images/web/forewarn.webp" alt="FOREWARN Disaster Hackathon 2.0 certificate" loading="lazy">
+            <img class="award-thumb object-top" src="images/web/forewarn.webp"
+              alt="FOREWARN Disaster Hackathon 2.0 certificate" loading="lazy">
             <div class="min-w-0">
               <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Top 5 of 84 teams, FOREWARN Disaster
                 Hackathon 2.0</h3>
@@ -1081,7 +1280,8 @@
             </div>
           </li>
           <li class="card flex gap-4 !p-4">
-            <img class="award-thumb" src="images/web/kibo.webp" alt="Kibo Robot Programming Challenge third place award" loading="lazy">
+            <img class="award-thumb" src="images/web/kibo.webp" alt="Kibo Robot Programming Challenge third place award"
+              loading="lazy">
             <div class="min-w-0">
               <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Third Place, Preliminary Round, 3rd Kibo
                 Robot Programming Challenge</h3>
@@ -1091,16 +1291,19 @@
             </div>
           </li>
           <li class="card flex gap-4 !p-4">
-            <img class="award-thumb" src="images/web/hult-prize.webp" alt="Hult Prize OnCampus semi-final selected teams" loading="lazy">
+            <img class="award-thumb" src="images/web/hult-prize.webp"
+              alt="Hult Prize OnCampus semi-final selected teams" loading="lazy">
             <div class="min-w-0">
               <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Semi-finalist, Hult Prize OnCampus</h3>
-              <p class="text-xs font-medium text-blue-700 dark:text-blue-400">BRAC University · 2025 · Team FLASH NEXUS</p>
+              <p class="text-xs font-medium text-blue-700 dark:text-blue-400">BRAC University · 2025 · Team FLASH NEXUS
+              </p>
               <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Reached the semi-final round
                 with CrisisCrew, our social venture for community disaster response.</p>
             </div>
           </li>
           <li class="card flex gap-4 !p-4">
-            <img class="award-thumb" src="images/web/uihp.webp" alt="University Innovation Hub Program Innovation Cohort 4 selected teams" loading="lazy">
+            <img class="award-thumb" src="images/web/uihp.webp"
+              alt="University Innovation Hub Program Innovation Cohort 4 selected teams" loading="lazy">
             <div class="min-w-0">
               <h3 class="text-sm font-semibold text-slate-900 dark:text-white">University Innovation Hub Program (UIHP)
                 Selection</h3>
@@ -1110,7 +1313,8 @@
             </div>
           </li>
           <li class="card flex gap-4 !p-4 md:col-span-2">
-            <img class="award-thumb object-top" src="images/web/womentor.webp" alt="Banglalink Womentor 5.0 announcement" loading="lazy">
+            <img class="award-thumb object-top" src="images/web/womentor.webp"
+              alt="Banglalink Womentor 5.0 announcement" loading="lazy">
             <div class="min-w-0">
               <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Top 15 of 400, Banglalink Womentor 5.0
               </h3>
@@ -1128,9 +1332,13 @@
 
         <div class="mt-6 grid gap-4 md:grid-cols-2">
           <article class="card !p-0 overflow-hidden">
-            <button class="yt-facade group relative block aspect-video w-full" data-id="QiMkLhXontk" aria-label="Play: IEEE ACDSA 2025 research presentation">
-              <img class="absolute inset-0 h-full w-full object-cover" src="https://i.ytimg.com/vi/QiMkLhXontk/hqdefault.jpg" alt="" loading="lazy">
-              <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i class="fas fa-play ml-1"></i></span></span>
+            <button class="yt-facade group relative block aspect-video w-full" data-id="QiMkLhXontk"
+              aria-label="Play: IEEE ACDSA 2025 research presentation">
+              <img class="absolute inset-0 h-full w-full object-cover"
+                src="https://i.ytimg.com/vi/QiMkLhXontk/hqdefault.jpg" alt="" loading="lazy">
+              <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span
+                  class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i
+                    class="fas fa-play ml-1"></i></span></span>
             </button>
             <div class="p-4">
               <h3 class="text-sm font-semibold text-slate-900 dark:text-white">IEEE ACDSA 2025: Riverbank Change
@@ -1142,9 +1350,13 @@
           </article>
 
           <article class="card !p-0 overflow-hidden">
-            <button class="yt-facade group relative block aspect-video w-full" data-id="t2ZhGVcpM8o" aria-label="Play: Tech Talk EP 06, Generative AI">
-              <img class="absolute inset-0 h-full w-full object-cover" src="https://i.ytimg.com/vi/t2ZhGVcpM8o/hqdefault.jpg" alt="" loading="lazy">
-              <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i class="fas fa-play ml-1"></i></span></span>
+            <button class="yt-facade group relative block aspect-video w-full" data-id="t2ZhGVcpM8o"
+              aria-label="Play: Tech Talk EP 06, Generative AI">
+              <img class="absolute inset-0 h-full w-full object-cover"
+                src="https://i.ytimg.com/vi/t2ZhGVcpM8o/hqdefault.jpg" alt="" loading="lazy">
+              <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span
+                  class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i
+                    class="fas fa-play ml-1"></i></span></span>
             </button>
             <div class="p-4">
               <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Tech Talk EP 06: Generative AI</h3>
@@ -1156,9 +1368,13 @@
           </article>
 
           <article class="card !p-0 overflow-hidden">
-            <button class="yt-facade group relative block aspect-video w-full" data-id="9s7S32-YpF8" aria-label="Play: TMI Project Bard 2024">
-              <img class="absolute inset-0 h-full w-full object-cover" src="https://i.ytimg.com/vi/9s7S32-YpF8/hqdefault.jpg" alt="" loading="lazy">
-              <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i class="fas fa-play ml-1"></i></span></span>
+            <button class="yt-facade group relative block aspect-video w-full" data-id="9s7S32-YpF8"
+              aria-label="Play: TMI Project Bard 2024">
+              <img class="absolute inset-0 h-full w-full object-cover"
+                src="https://i.ytimg.com/vi/9s7S32-YpF8/hqdefault.jpg" alt="" loading="lazy">
+              <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span
+                  class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i
+                    class="fas fa-play ml-1"></i></span></span>
             </button>
             <div class="p-4">
               <h3 class="text-sm font-semibold text-slate-900 dark:text-white">TMI Project: Bard (2024)</h3>
@@ -1170,22 +1386,31 @@
           </article>
 
           <article class="card !p-0 overflow-hidden">
-            <button class="yt-facade group relative block aspect-video w-full" data-id="7L2zIC3JycE" aria-label="Play: 48-Hour Film Challenge, Bard College">
-              <img class="absolute inset-0 h-full w-full object-cover" src="https://i.ytimg.com/vi/7L2zIC3JycE/hqdefault.jpg" alt="" loading="lazy">
-              <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i class="fas fa-play ml-1"></i></span></span>
+            <button class="yt-facade group relative block aspect-video w-full" data-id="7L2zIC3JycE"
+              aria-label="Play: 48-Hour Film Challenge, Bard College">
+              <img class="absolute inset-0 h-full w-full object-cover"
+                src="https://i.ytimg.com/vi/7L2zIC3JycE/hqdefault.jpg" alt="" loading="lazy">
+              <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span
+                  class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i
+                    class="fas fa-play ml-1"></i></span></span>
             </button>
             <div class="p-4">
               <h3 class="text-sm font-semibold text-slate-900 dark:text-white">48-Hour Film Challenge, Bard
                 College</h3>
               <p class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">Short film · Spring 2024</p>
-              <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Storytelling from in front of the camera, with a
+              <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Storytelling from in front of the camera, with
+                a
                 diverse team under tight time constraints.</p>
             </div>
           </article>
           <article class="card !p-0 overflow-hidden md:col-span-2 md:flex">
-            <button class="yt-facade group relative block aspect-video w-full flex-none md:w-1/2" data-id="5mEx56ZQc3A" data-wrap="flex-none md:w-1/2" aria-label="Play: What is tokenization? (Bangla explainer)">
-              <img class="absolute inset-0 h-full w-full object-cover" src="https://i.ytimg.com/vi/5mEx56ZQc3A/hqdefault.jpg" alt="" loading="lazy">
-              <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i class="fas fa-play ml-1"></i></span></span>
+            <button class="yt-facade group relative block aspect-video w-full flex-none md:w-1/2" data-id="5mEx56ZQc3A"
+              data-wrap="flex-none md:w-1/2" aria-label="Play: What is tokenization? (Bangla explainer)">
+              <img class="absolute inset-0 h-full w-full object-cover"
+                src="https://i.ytimg.com/vi/5mEx56ZQc3A/hqdefault.jpg" alt="" loading="lazy">
+              <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span
+                  class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i
+                    class="fas fa-play ml-1"></i></span></span>
             </button>
             <div class="flex flex-col p-4 md:p-5">
               <h3 class="text-sm font-semibold text-slate-900 dark:text-white">TOKENIZE: Transformer in Bangla</h3>
@@ -1195,7 +1420,8 @@
                 through self-attention, positional encoding and multi-head attention to tokenization and next-token
                 prediction, for students who learn best in their first language.</p>
               <div class="mt-3 flex flex-wrap gap-2">
-                <a class="btn-sm" href="https://www.youtube.com/@tokenize20" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> Channel</a>
+                <a class="btn-sm" href="https://www.youtube.com/@tokenize20" target="_blank" rel="noopener"><i
+                    class="fab fa-youtube"></i> Channel</a>
               </div>
             </div>
           </article>
@@ -1211,8 +1437,9 @@
             <p class="skill-label">Research methods</p>
             <div class="flex flex-wrap gap-1.5">
               <span class="chip chip-blue">Self-supervised learning (MAE)</span><span class="chip chip-blue">State-space
-                models (Mamba)</span><span class="chip chip-blue">Diffusion models</span><span class="chip chip-blue">GANs</span><span
-                class="chip chip-blue">Attention architectures</span><span class="chip chip-blue">Reinforcement
+                models (Mamba)</span><span class="chip chip-blue">Diffusion models</span><span
+                class="chip chip-blue">GANs</span><span class="chip chip-blue">Attention architectures</span><span
+                class="chip chip-blue">Reinforcement
                 learning</span><span class="chip chip-blue">Benchmark design &amp; equivalence testing</span>
             </div>
           </div>
@@ -1254,7 +1481,8 @@
             <p class="skill-label">Languages</p>
             <div class="flex flex-wrap items-center gap-1.5">
               <span class="chip chip-blue">English: IELTS Academic 7.5 (L 8.0 · R 8.5 · W 6.5 · S 7.5)</span>
-              <a class="btn-sm" href="Showrin_Rahman_IELTS.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Score report</a>
+              <a class="btn-sm" href="Showrin_Rahman_IELTS.pdf" target="_blank" rel="noopener"><i
+                  class="fas fa-file-pdf"></i> Score report</a>
               <span class="chip">Bengali: native</span><span class="chip">Hindi: conversational</span>
             </div>
           </div>
@@ -1268,8 +1496,10 @@
           <div class="lg:flex lg:items-center lg:justify-between lg:gap-8">
             <div class="min-w-0">
               <h2 class="mt-1 font-serif text-2xl font-semibold sm:text-3xl">Let's talk research</h2>
-              <p class="mt-3 max-w-2xl text-sm leading-relaxed text-slate-300">I am looking for PhD positions and research
-                collaborations in computer vision and geospatial AI. Email is the best way to reach me, and I am happy to
+              <p class="mt-3 max-w-2xl text-sm leading-relaxed text-slate-300">I am looking for PhD positions and
+                research
+                collaborations in computer vision and geospatial AI. Email is the best way to reach me, and I am happy
+                to
                 share code, slides or more detail on any of the work above.</p>
             </div>
             <div class="mt-5 flex flex-wrap gap-3 lg:mt-0 lg:flex-none lg:flex-col xl:flex-row">
@@ -1281,18 +1511,25 @@
                   class="fas fa-file-pdf"></i> Download CV</a>
             </div>
           </div>
-          <div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate-300 lg:border-t lg:border-white/10 lg:pt-5">
-            <a class="hover:text-white" href="https://www.linkedin.com/in/showrin-rahman" target="_blank" rel="noopener"><i class="fab fa-linkedin mr-1.5"></i>LinkedIn</a>
-            <a class="hover:text-white" href="https://github.com/showrin20" target="_blank" rel="noopener"><i class="fab fa-github mr-1.5"></i>GitHub</a>
-            <a class="hover:text-white" href="https://orcid.org/0009-0000-0588-3496" target="_blank" rel="noopener"><i class="ai ai-orcid mr-1.5"></i>ORCID</a>
-            <a class="hover:text-white" href="https://www.alphaxiv.org/@showrin-rahman" target="_blank" rel="noopener"><span class="mr-1.5 font-serif font-bold">α</span>alphaXiv</a>
-            <a class="hover:text-white" href="https://www.youtube.com/@tokenize20" target="_blank" rel="noopener"><i class="fab fa-youtube mr-1.5"></i>YouTube</a>
+          <div
+            class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate-300 lg:border-t lg:border-white/10 lg:pt-5">
+            <a class="hover:text-white" href="https://www.linkedin.com/in/showrin-rahman" target="_blank"
+              rel="noopener"><i class="fab fa-linkedin mr-1.5"></i>LinkedIn</a>
+            <a class="hover:text-white" href="https://github.com/showrin20" target="_blank" rel="noopener"><i
+                class="fab fa-github mr-1.5"></i>GitHub</a>
+            <a class="hover:text-white" href="https://orcid.org/0009-0000-0588-3496" target="_blank" rel="noopener"><i
+                class="ai ai-orcid mr-1.5"></i>ORCID</a>
+            <a class="hover:text-white" href="https://www.alphaxiv.org/@showrin-rahman" target="_blank"
+              rel="noopener"><span class="mr-1.5 font-serif font-bold">α</span>alphaXiv</a>
+            <a class="hover:text-white" href="https://www.youtube.com/@tokenize20" target="_blank" rel="noopener"><i
+                class="fab fa-youtube mr-1.5"></i>YouTube</a>
             <span><i class="fas fa-map-marker-alt mr-1.5"></i>Dhaka, Bangladesh (UTC+6)</span>
           </div>
         </div>
       </section>
 
-      <footer class="flex flex-wrap items-center justify-between gap-2 border-t border-slate-200 pt-6 text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
+      <footer
+        class="flex flex-wrap items-center justify-between gap-2 border-t border-slate-200 pt-6 text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
         <p>© 2026 Showrin Rahman</p>
         <p>Last updated December 2026</p>
       </footer>
