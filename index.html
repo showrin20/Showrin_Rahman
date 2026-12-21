@@ -40,7 +40,8 @@
       "https://www.linkedin.com/in/showrin-rahman",
       "https://github.com/showrin20",
       "https://orcid.org/0009-0000-0588-3496",
-      "https://www.alphaxiv.org/@showrin-rahman"
+      "https://www.alphaxiv.org/@showrin-rahman",
+      "https://www.youtube.com/@tokenize20"
     ]
   }
   </script>
@@ -1190,6 +1191,24 @@
                 diverse team under tight time constraints.</p>
             </div>
           </article>
+          <article class="card !p-0 overflow-hidden md:col-span-2 md:flex">
+            <button class="yt-facade group relative block aspect-video w-full flex-none md:w-1/2" data-id="5mEx56ZQc3A" data-wrap="flex-none md:w-1/2" aria-label="Play: What is tokenization? (Bangla explainer)">
+              <img class="absolute inset-0 h-full w-full object-cover" src="https://i.ytimg.com/vi/5mEx56ZQc3A/hqdefault.jpg" alt="" loading="lazy">
+              <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i class="fas fa-play ml-1"></i></span></span>
+            </button>
+            <div class="flex flex-col p-4 md:p-5">
+              <p class="text-[11px] font-semibold uppercase tracking-wide text-blue-700 dark:text-blue-400">Teaching &amp;
+                outreach · YouTube</p>
+              <h3 class="mt-0.5 text-sm font-semibold text-slate-900 dark:text-white">TOKENIZE: Transformer in Bangla</h3>
+              <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">My YouTube channel explains how language models
+                work, in Bangla, with hand-drawn animations. The <em>Transformer in Bangla</em> series walks from RNNs
+                through self-attention, positional encoding and multi-head attention to tokenization and next-token
+                prediction, for students who learn best in their first language.</p>
+              <div class="mt-3 flex flex-wrap gap-2">
+                <a class="btn-sm" href="https://www.youtube.com/@tokenize20" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> Channel</a>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -1275,6 +1294,7 @@
             <a class="hover:text-white" href="https://github.com/showrin20" target="_blank" rel="noopener"><i class="fab fa-github mr-1.5"></i>GitHub</a>
             <a class="hover:text-white" href="https://orcid.org/0009-0000-0588-3496" target="_blank" rel="noopener"><i class="ai ai-orcid mr-1.5"></i>ORCID</a>
             <a class="hover:text-white" href="https://www.alphaxiv.org/@showrin-rahman" target="_blank" rel="noopener"><span class="mr-1.5 font-serif font-bold">α</span>alphaXiv</a>
+            <a class="hover:text-white" href="https://www.youtube.com/@tokenize20" target="_blank" rel="noopener"><i class="fab fa-youtube mr-1.5"></i>YouTube</a>
             <span><i class="fas fa-map-marker-alt mr-1.5"></i>Dhaka, Bangladesh (UTC+6)</span>
           </div>
         </div>
@@ -1345,7 +1365,7 @@
     document.querySelectorAll('.yt-facade').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var wrap = document.createElement('div');
-        wrap.className = 'relative aspect-video w-full';
+        wrap.className = 'relative aspect-video w-full ' + (btn.dataset.wrap || '');
         wrap.innerHTML = '<iframe class="absolute inset-0 h-full w-full" src="https://www.youtube-nocookie.com/embed/' + btn.dataset.id +
           '?autoplay=1&rel=0" title="YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
         btn.replaceWith(wrap);
