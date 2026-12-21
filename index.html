@@ -486,8 +486,9 @@
                 <span class="text-xs text-slate-500 dark:text-slate-400">cs.CV · Nov 2026</span>
               </div>
               <h4 class="pub-title">Benchmarking Geospatial Foundation Models under Calibrated Label Errors</h4>
-              <p class="pub-authors">Mollah Md Saif, <span class="me">Showrin Rahman</span>, Anindya Majumder, Sowad
-                Rahman, Md. Golam Rabiul Alam</p>
+              <p class="pub-authors">Mollah Md Saif<sup>*</sup>, <span class="me">Showrin Rahman</span><sup>*</sup>, Anindya
+                Majumder, Sowad Rahman, Md. Golam Rabiul Alam <span class="text-xs text-slate-500 dark:text-slate-400">(<sup>*</sup>equal
+                contribution)</span></p>
               <p class="pub-venue">arXiv:2611.30215, 2026</p>
               <p class="pub-tldr">A benchmark protocol for fine-tuning geospatial foundation models (GFMs) with imperfect
                 labels: four spatially structured label-error types, calibrated to equal label mIoU, tested across
@@ -711,15 +712,19 @@
                 </div>
               </div>
               <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
-                <li>Designed a 9-stage multi-agent generative pipeline (<strong>StyleGenAI</strong>) that enforces
-                  cultural and structural constraints on garment generation through a rule-based verification layer: a
-                  hybrid symbolic–neural approach to controllable generation.</li>
-                <li>Currently investigating <strong>diffusion-based virtual try-on</strong>, focusing on
-                  garment-consistent image synthesis under pose and identity constraints.</li>
-                <li>Built an LLM-based automated assessment system (<strong>AnyExamAI</strong>) for open-ended response
-                  generation and scoring, addressing evaluation bottlenecks in large-scale language testing.</li>
-                <li>Developed an agentic document and scheduling assistant (<strong>Agent MD</strong>) integrating
-                  Google Drive and Calendar for natural-language interaction over documents and schedules.</li>
+                <li><strong>Elantique</strong> (ongoing): designing a nine-stage multi-agent generative pipeline for
+                  apparel design, with a rule-based verification layer that enforces cultural and structural garment
+                  constraints. Now integrating a pretrained <strong>diffusion-based virtual try-on</strong> model
+                  for identity- and pose-preserving garment synthesis.</li>
+                <li>Built and launched <strong>gobroaad</strong>, a full-stack AI IELTS preparation platform (FastAPI,
+                  React/TypeScript) serving <strong>100+ users</strong>, with LLM-scored speaking, writing and listening
+                  modules, timed mock exams and PDF feedback reports.</li>
+                <li>Cut the response latency of an internal LangChain RAG assistant by <strong>50%</strong> (about 60 s
+                  to 30 s) by reworking retrieval, chunking and orchestration. Added Google Drive and Calendar
+                  integration with automatic index sync, context-isolated conversations and source-grounded answers.</li>
+                <li>Contributed to <a class="link" href="https://www.agrogpt.app/" target="_blank" rel="noopener"><strong>AgroGPT</strong></a>,
+                  ACI's AI agriculture platform for Bangladeshi farmers: leaf-image crop disease detection, specialist AI
+                  assistants, Bengali voice chat, and weather and market-price insights.</li>
               </ul>
             </div>
           </li>
@@ -922,8 +927,8 @@
           <article class="card flex gap-4 !p-4">
             <img src="images/web/gobroaad.webp" alt="gobroaad landing page" class="h-20 w-28 flex-none rounded-lg object-cover object-top" loading="lazy">
             <div class="min-w-0">
-              <h4 class="text-sm font-semibold text-slate-900 dark:text-white">gobroaad <span class="font-normal text-slate-500">(beta)</span></h4>
-              <p class="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">IELTS practice platform with
+              <h4 class="text-sm font-semibold text-slate-900 dark:text-white">gobroaad</h4>
+              <p class="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">IELTS practice platform with 100+ users:
                 full mock tests, AI feedback on answers, an AI speaking examiner and a 15-minute diagnostic.</p>
               <a class="mt-1 inline-block text-xs link" href="https://www.gobroaad.com/" target="_blank" rel="noopener">Live site</a>
             </div>
