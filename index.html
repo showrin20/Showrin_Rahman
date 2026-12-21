@@ -145,9 +145,16 @@
     <button id="menu-open" class="icon-btn" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">
       <i class="fas fa-bars"></i>
     </button>
-    <a href="#About" class="min-w-0 flex-1">
+    <a href="#About" class="flex min-w-0 flex-1 items-center gap-2.5">
+      <video class="h-9 w-9 flex-none rounded-full bg-white object-cover" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback preload="auto"
+        poster="images/web/logo-sketch-poster.webp" aria-label="Animated sketch portrait of Showrin Rahman" data-logo>
+        <source src="images/web/logo-sketch.webm" type="video/webm">
+          <source src="images/web/logo-sketch.mp4" type="video/mp4">
+      </video>
+      <span class="min-w-0">
       <p class="truncate font-serif text-base font-semibold text-slate-900 dark:text-white">Showrin Rahman</p>
       <p class="truncate text-[11px] text-blue-700 dark:text-blue-400">Computer Vision · Geospatial AI</p>
+      </span>
     </a>
     <a href="CV_OF_Showrin_Rahman.pdf" class="btn-sm" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> CV</a>
     <button class="icon-btn theme-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon dark:hidden"></i><i
@@ -164,8 +171,11 @@
 
     <div class="px-1 text-center">
       <a href="#About" class="inline-block">
-        <img src="images/web/showrin-rahman.webp" alt="Portrait of Showrin Rahman" width="112" height="112"
-          class="mx-auto h-28 w-28 rounded-full object-cover ring-4 ring-blue-100 dark:ring-blue-500/20">
+        <video class="mx-auto h-28 w-28 rounded-full bg-white object-cover ring-4 ring-blue-100 dark:ring-blue-500/20" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback preload="auto"
+          poster="images/web/logo-sketch-poster.webp" aria-label="Animated sketch portrait of Showrin Rahman" data-logo>
+          <source src="images/web/logo-sketch.webm" type="video/webm">
+          <source src="images/web/logo-sketch.mp4" type="video/mp4">
+        </video>
       </a>
       <p class="mt-3 font-serif text-xl font-semibold text-slate-900 dark:text-white">Showrin Rahman</p>
       <p class="text-xs text-slate-500 dark:text-slate-400">Computer Vision · Geospatial AI</p>
@@ -231,8 +241,8 @@
               <span class="block sm:inline">Dhaka, Bangladesh</span>
             </p>
           </div>
-          <img src="images/web/showrin-rahman.webp" alt="Portrait of Showrin Rahman" width="112" height="112"
-            class="h-24 w-24 flex-none rounded-full object-cover ring-4 ring-blue-100 lg:hidden dark:ring-blue-500/20">
+          <img src="images/web/showrin-rahman.webp" alt="Photo of Showrin Rahman" width="128" height="128"
+            class="h-24 w-24 flex-none rounded-full object-cover shadow-md ring-4 ring-blue-100 sm:h-32 sm:w-32 dark:ring-blue-500/20">
         </div>
 
         <div
@@ -1273,6 +1283,11 @@
   </main>
 
   <script>
+    // Animated sketch logo: show the finished drawing instead of the animation when motion is reduced
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('video[data-logo]').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
+    }
+
     // Theme toggle
     document.querySelectorAll('.theme-toggle').forEach(function (btn) {
       btn.addEventListener('click', function () {
