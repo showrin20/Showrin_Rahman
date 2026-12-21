@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://showrin-rahman.vercel.app/sitemap.xml
