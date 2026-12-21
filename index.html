@@ -86,7 +86,7 @@
     @layer components {
       .card { @apply rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900; }
       .section-title { @apply font-serif text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl dark:text-white; }
-      .section-lead { @apply mt-2 max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-400; }
+      .section-lead { @apply mt-2 max-w-2xl text-sm leading-relaxed text-slate-600 lg:max-w-3xl dark:text-slate-400; }
       .body-text { @apply text-[15px] leading-relaxed text-slate-700 dark:text-slate-300; }
       .chip { @apply inline-flex items-center rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300; }
       .chip-blue { @apply bg-blue-50 text-blue-800 dark:bg-blue-500/10 dark:text-blue-300; }
@@ -101,12 +101,12 @@
       .nav-link i { @apply w-4 text-center text-xs opacity-70; }
       .icon-btn { @apply inline-flex h-9 w-9 items-center justify-center rounded-lg text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white; }
       .pub { @apply card flex gap-5 scroll-mt-24 transition-shadow hover:shadow-md; }
-      .pub-tile { @apply hidden h-24 w-32 flex-none flex-col items-center justify-center rounded-lg text-center font-semibold leading-tight text-white sm:flex; }
-      .pub-img { @apply hidden h-24 w-32 flex-none rounded-lg border border-slate-200 object-cover sm:block dark:border-slate-700; }
+      .pub-tile { @apply hidden h-24 w-32 flex-none flex-col items-center justify-center rounded-lg text-center font-semibold leading-tight text-white sm:flex lg:h-28 lg:w-40; }
+      .pub-img { @apply hidden h-24 w-32 flex-none rounded-lg border border-slate-200 object-cover sm:block lg:h-28 lg:w-40 dark:border-slate-700; }
       .pub-title { @apply font-serif text-[17px] font-semibold leading-snug text-slate-900 dark:text-white; }
       .pub-authors { @apply mt-1 text-sm text-slate-600 dark:text-slate-400; }
       .pub-venue { @apply mt-0.5 text-sm italic text-slate-500 dark:text-slate-400; }
-      .pub-tldr { @apply mt-2 max-w-[75ch] text-sm leading-relaxed text-slate-700 dark:text-slate-300; }
+      .pub-tldr { @apply mt-2 max-w-[75ch] text-sm leading-relaxed text-slate-700 lg:max-w-none dark:text-slate-300; }
       .bib { @apply mt-2 overflow-x-auto rounded-lg bg-slate-950 p-3 pr-16 font-mono text-[11px] leading-relaxed text-slate-100; }
       .tl-dot { @apply absolute -left-[calc(1.5rem+6px)] top-6 h-2.5 w-2.5 rounded-full ring-4 ring-slate-50 dark:ring-slate-950; }
       .award-thumb { @apply h-16 w-16 flex-none rounded-lg border border-slate-200 object-cover dark:border-slate-700; }
@@ -150,16 +150,12 @@
     <button id="menu-open" class="icon-btn" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">
       <i class="fas fa-bars"></i>
     </button>
-    <a href="#About" class="flex min-w-0 flex-1 items-center gap-2.5">
+    <a href="#About" class="mr-auto flex items-center" aria-label="Showrin Rahman">
       <video class="h-9 w-9 flex-none rounded-full bg-white object-cover" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback preload="auto"
         poster="images/web/logo-sketch-poster.webp" aria-label="Animated sketch portrait of Showrin Rahman" data-logo>
         <source src="images/web/logo-sketch.webm" type="video/webm">
-          <source src="images/web/logo-sketch.mp4" type="video/mp4">
+        <source src="images/web/logo-sketch.mp4" type="video/mp4">
       </video>
-      <span class="min-w-0">
-      <p class="truncate font-serif text-base font-semibold text-slate-900 dark:text-white">Showrin Rahman</p>
-      <p class="truncate text-[11px] text-blue-700 dark:text-blue-400">Computer Vision · Geospatial AI</p>
-      </span>
     </a>
     <a href="CV_OF_Showrin_Rahman.pdf" class="btn-sm" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> CV</a>
     <button class="icon-btn theme-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon dark:hidden"></i><i
@@ -229,8 +225,8 @@
   </aside>
 
   <!-- Main content -->
-  <main id="main" class="px-4 pb-10 pt-20 sm:px-6 lg:ml-64 lg:px-12 lg:pt-12">
-    <div class="mx-auto max-w-4xl space-y-16">
+  <main id="main" class="px-4 pb-10 pt-20 sm:px-6 lg:ml-64 lg:px-10 lg:pt-12 xl:px-14">
+    <div class="mx-auto max-w-4xl space-y-16 lg:max-w-6xl lg:space-y-14">
 
       <!-- ============ ABOUT ============ -->
       <section id="About">
@@ -253,55 +249,67 @@
             class="h-24 w-24 flex-none rounded-full object-cover shadow-md ring-4 ring-blue-100 sm:h-32 sm:w-32 dark:ring-blue-500/20">
         </div>
 
-        <div
-          class="mt-6 flex flex-col gap-4 rounded-2xl border border-blue-200 bg-blue-50/70 p-5 sm:flex-row sm:items-center sm:justify-between dark:border-blue-500/30 dark:bg-blue-500/10">
-          <div>
+        <div class="lg:mt-8 lg:grid lg:grid-cols-12 lg:grid-rows-[auto_1fr] lg:items-start lg:gap-x-8 lg:gap-y-4">
+          <div
+            class="mt-6 rounded-2xl border border-blue-200 bg-blue-50/70 p-5 lg:col-span-5 lg:col-start-8 lg:row-start-1 lg:mt-0 xl:col-span-4 xl:col-start-9 dark:border-blue-500/30 dark:bg-blue-500/10">
             <p class="font-semibold text-blue-900 dark:text-blue-200">I am seeking PhD positions.</p>
             <p class="mt-0.5 text-sm text-blue-900/80 dark:text-blue-200/80">Computer vision and geospatial machine
               learning, especially learning from scarce or imperfect labels.</p>
+            <div class="mt-3.5 flex flex-wrap items-center gap-2">
+              <a href="https://www.linkedin.com/in/showrin-rahman" target="_blank" rel="noopener"
+                class="btn-sm border-blue-200/80 bg-white/80 text-blue-900 dark:border-blue-500/30 dark:bg-slate-900/50 dark:text-blue-200"><i
+                  class="fab fa-linkedin"></i> LinkedIn</a>
+              <a href="https://github.com/showrin20" target="_blank" rel="noopener"
+                class="btn-sm border-blue-200/80 bg-white/80 text-blue-900 dark:border-blue-500/30 dark:bg-slate-900/50 dark:text-blue-200"><i
+                  class="fab fa-github"></i> GitHub</a>
+              <a href="https://orcid.org/0009-0000-0588-3496" target="_blank" rel="noopener"
+                class="btn-sm border-blue-200/80 bg-white/80 text-blue-900 dark:border-blue-500/30 dark:bg-slate-900/50 dark:text-blue-200"><i
+                  class="ai ai-orcid"></i> ORCID</a>
+              <a href="https://www.alphaxiv.org/@showrin-rahman" target="_blank" rel="noopener"
+                class="btn-sm border-blue-200/80 bg-white/80 text-blue-900 dark:border-blue-500/30 dark:bg-slate-900/50 dark:text-blue-200"><span
+                  class="font-serif text-sm font-bold leading-none">α</span> alphaXiv</a>
+              <a href="https://www.youtube.com/@tokenize20" target="_blank" rel="noopener"
+                class="btn-sm border-blue-200/80 bg-white/80 text-blue-900 dark:border-blue-500/30 dark:bg-slate-900/50 dark:text-blue-200"><i
+                  class="fab fa-youtube"></i> YouTube</a>
+            </div>
           </div>
-          <div class="flex flex-none flex-wrap gap-2">
-            <a href="mailto:showrinrahman26@gmail.com" class="btn-primary"><i class="fas fa-envelope"></i> Email me</a>
-            <a href="CV_OF_Showrin_Rahman.pdf" target="_blank" rel="noopener" class="btn-secondary"><i
-                class="fas fa-file-pdf"></i> CV</a>
+
+          <div class="mt-6 max-w-[70ch] space-y-4 body-text lg:col-span-7 lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:mt-0 lg:max-w-none xl:col-span-8">
+            <p>
+              I am a computer vision researcher from Bangladesh. I completed my B.Sc. in Computer Science at BRAC
+              University in 2025 (CGPA 3.62/4.00, cum laude), including a fully funded exchange semester at
+              <strong>Bard College, New York</strong>, through the <strong>OSUN Undergraduate Mobility
+                Scholarship</strong>. I now work as an AI Application Developer at ACI PLC in Dhaka.
+            </p>
+            <p>
+              My research asks how we can build vision models that stay reliable when labels are scarce, noisy or
+              expensive to collect. This question first struck me while working on riverbank erosion along the Jamuna
+              River, where thousands of families lose their homes every year. My work on this problem spans an
+              <a class="link" href="#pub-acdsa">IEEE ACDSA paper</a> on riverbank change detection, my
+              <a class="link" href="#pub-thesis">undergraduate thesis</a> on self-supervised segmentation of Synthetic
+              Aperture Radar (SAR) imagery with Masked Autoencoders and Mamba, and, most recently, a
+              <a class="link" href="#pub-gfm">benchmark of geospatial foundation models</a> under calibrated label errors.
+            </p>
+            <p>
+              Alongside this, I have worked on controllable diffusion models (<a class="link" href="#pub-twig">TWIG</a>,
+              <a class="link" href="#pub-textdiffuser">TextDiffuser-RL</a>) and on image deblurring
+              (<a class="link" href="#pub-msfaa">MSFAA, IEEE EUROCON 2025</a>), which I later extended into OCR pipelines
+              for degraded documents with 276 Holdings in Seoul.
+            </p>
+            <p>
+              I am seeking PhD positions where I can keep working on label-efficient and robust visual learning for Earth
+              observation and climate resilience. I am especially interested in developing practical, efficient, and
+              deployable AI solutions with meaningful societal and environmental impact.
+            </p>
           </div>
-        </div>
 
-        <div class="mt-6 max-w-[70ch] space-y-4 body-text">
-          <p>
-            I am a computer vision researcher from Bangladesh. I completed my B.Sc. in Computer Science at BRAC
-            University in 2025 (CGPA 3.62/4.00, cum laude), including a fully funded exchange semester at
-            <strong>Bard College, New York</strong>, through the <strong>OSUN Undergraduate Mobility
-              Scholarship</strong>. I now work as an AI Application Developer at ACI PLC in Dhaka.
-          </p>
-          <p>
-            My research asks how we can build vision models that stay reliable when labels are scarce, noisy or
-            expensive to collect. This question first struck me while working on riverbank erosion along the Jamuna
-            River, where thousands of families lose their homes every year. My work on this problem spans an
-            <a class="link" href="#pub-acdsa">IEEE ACDSA paper</a> on riverbank change detection, my
-            <a class="link" href="#pub-thesis">undergraduate thesis</a> on self-supervised segmentation of Synthetic
-            Aperture Radar (SAR) imagery with Masked Autoencoders and Mamba, and, most recently, a
-            <a class="link" href="#pub-gfm">benchmark of geospatial foundation models</a> under calibrated label errors.
-          </p>
-          <p>
-            Alongside this, I have worked on controllable diffusion models (<a class="link" href="#pub-twig">TWIG</a>,
-            <a class="link" href="#pub-textdiffuser">TextDiffuser-RL</a>) and on image deblurring
-            (<a class="link" href="#pub-msfaa">MSFAA, IEEE EUROCON 2025</a>), which I later extended into OCR pipelines
-            for degraded documents with 276 Holdings in Seoul.
-          </p>
-          <p>
-            I am seeking PhD positions where I can keep working on label-efficient and robust visual learning for Earth
-            observation and climate resilience. I am especially interested in developing practical, efficient, and
-            deployable AI solutions with meaningful societal and environmental impact.
-          </p>
+          <ul class="mt-6 flex flex-col gap-y-1.5 border-t border-slate-200 pt-4 text-sm text-slate-600 sm:flex-row sm:flex-wrap sm:gap-x-6 sm:gap-y-2 lg:col-span-5 lg:col-start-8 lg:row-start-2 lg:mt-0 lg:flex-col lg:flex-nowrap lg:gap-0 lg:divide-y lg:divide-slate-100 lg:rounded-2xl lg:border lg:bg-white lg:p-5 lg:shadow-sm xl:col-span-4 xl:col-start-9 dark:border-slate-800 dark:text-slate-400 lg:dark:divide-slate-800 lg:dark:bg-slate-900">
+            <li class="lg:py-2 lg:first:pt-0 lg:last:pb-0"><a class="hover:text-slate-900 dark:hover:text-white" href="#Publications"><strong class="font-semibold text-slate-900 dark:text-white">3</strong> peer-reviewed papers (IEEE ×2, Springer)</a></li>
+            <li class="lg:py-2 lg:first:pt-0 lg:last:pb-0"><a class="hover:text-slate-900 dark:hover:text-white" href="#Publications"><strong class="font-semibold text-slate-900 dark:text-white">2</strong> arXiv preprints</a></li>
+            <li class="lg:py-2 lg:first:pt-0 lg:last:pb-0"><a class="hover:text-slate-900 dark:hover:text-white" href="#Education">CGPA <strong class="font-semibold text-slate-900 dark:text-white">3.62</strong>/4.00, cum laude</a></li>
+            <li class="lg:py-2 lg:first:pt-0 lg:last:pb-0"><a class="hover:text-slate-900 dark:hover:text-white" href="#Education">OSUN exchange scholar, Bard College</a></li>
+          </ul>
         </div>
-
-        <ul class="mt-6 flex flex-col gap-y-1.5 border-t sm:flex-row sm:flex-wrap sm:gap-x-6 sm:gap-y-2 border-slate-200 pt-4 text-sm text-slate-600 dark:border-slate-800 dark:text-slate-400">
-          <li><a class="hover:text-slate-900 dark:hover:text-white" href="#Publications"><strong class="font-semibold text-slate-900 dark:text-white">3</strong> peer-reviewed papers (IEEE ×2, Springer)</a></li>
-          <li><a class="hover:text-slate-900 dark:hover:text-white" href="#Publications"><strong class="font-semibold text-slate-900 dark:text-white">2</strong> arXiv preprints</a></li>
-          <li><a class="hover:text-slate-900 dark:hover:text-white" href="#Education">CGPA <strong class="font-semibold text-slate-900 dark:text-white">3.62</strong>/4.00, cum laude</a></li>
-          <li><a class="hover:text-slate-900 dark:hover:text-white" href="#Education">OSUN exchange scholar, Bard College</a></li>
-        </ul>
       </section>
 
       <!-- ============ NEWS ============ -->
@@ -456,7 +464,7 @@
         <div class="space-y-4">
 
           <article id="pub-gfm" class="pub">
-            <div class="pub-tile bg-rose-700"><span class="text-xs opacity-80">arXiv</span><span class="text-xl">2026</span></div>
+            <img class="pub-img" src="images/web/gfm-benchmark.webp" alt="Satellite land-cover segmentation comparing clean boundaries with calibrated spatial label errors" loading="lazy">
             <div class="min-w-0 flex-1">
               <h4 class="pub-title">Benchmarking Geospatial Foundation Models under Calibrated Label Errors</h4>
               <p class="pub-authors">Mollah Md Saif<sup>*</sup>, <span class="me">Showrin Rahman</span><sup>*</sup>, Anindya
@@ -532,7 +540,7 @@
         <div class="space-y-4">
 
           <article id="pub-acdsa" class="pub">
-            <div class="pub-tile bg-teal-700"><span class="text-xs opacity-80">IEEE ACDSA</span><span class="text-xl">2025</span></div>
+            <img class="pub-img" src="images/web/jamuna-riverbank.webp" alt="Overhead satellite view of the braided Jamuna River showing multi-temporal riverbank change contours" loading="lazy">
             <div class="min-w-0 flex-1">
               <h4 class="pub-title">Riverbank Change Detection in the Jamuna River Basin, Bangladesh: A Remote Sensing
                 and Machine Learning Approach</h4>
@@ -567,7 +575,7 @@
           </article>
 
           <article id="pub-msfaa" class="pub">
-            <div class="pub-tile bg-blue-700"><span class="text-xs opacity-80">IEEE EUROCON</span><span class="text-xl">2025</span></div>
+            <img class="pub-img" src="images/web/msfaa-deblur.webp" alt="Split comparison showing motion-blurred street scene on the left restored to sharp detail on the right" loading="lazy">
             <div class="min-w-0 flex-1">
               <h4 class="pub-title">Multi-Scale Feature Fusion with Adaptive Attention for Robust Image Deblurring</h4>
               <p class="pub-authors">Sowad Rahman, <span class="me">Showrin Rahman</span>, Kyung Seo Kim, Md. Tanvir
@@ -806,7 +814,7 @@
         <p class="section-lead">Experimental work around my publications, from hackathon prototypes to course
           research.</p>
 
-        <div class="mt-6 grid gap-4 md:grid-cols-2">
+        <div class="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
 
           <article class="card flex flex-col !p-0 overflow-hidden">
             <img src="images/web/coastline-defenders.webp" alt="Coastline Defenders poster: Jamuna riverbank erosion forecasting" class="h-44 w-full object-cover object-top" loading="lazy">
@@ -935,8 +943,8 @@
       <section id="Education">
         <h2 class="section-title">Education &amp; Activities</h2>
 
-        <div class="mt-6 space-y-4">
-          <article class="card">
+        <div class="mt-6 space-y-4 lg:grid lg:grid-cols-2 lg:gap-4 lg:space-y-0">
+          <article class="card lg:col-span-2">
             <div class="flex flex-wrap items-start justify-between gap-2">
               <div>
                 <h3 class="font-semibold text-slate-900 dark:text-white">BRAC University, Dhaka, Bangladesh</h3>
@@ -1082,7 +1090,7 @@
                 BRAC IC4 innovation cohort.</p>
             </div>
           </li>
-          <li class="card flex gap-4 !p-4">
+          <li class="card flex gap-4 !p-4 md:col-span-2">
             <img class="award-thumb object-top" src="images/web/womentor.webp" alt="Banglalink Womentor 5.0 announcement" loading="lazy">
             <div class="min-w-0">
               <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Top 15 of 400, Banglalink Womentor 5.0
@@ -1238,19 +1246,23 @@
       <section id="Contact">
         <div
           class="rounded-2xl bg-gradient-to-br from-slate-900 to-blue-950 p-6 text-white shadow-lg sm:p-8 dark:from-slate-900 dark:to-blue-950 dark:ring-1 dark:ring-slate-800">
-          <h2 class="mt-1 font-serif text-2xl font-semibold sm:text-3xl">Let's talk research</h2>
-          <p class="mt-3 max-w-2xl text-sm leading-relaxed text-slate-300">I am looking for PhD positions and research
-            collaborations in computer vision and geospatial AI. Email is the best way to reach me, and I am happy to
-            share code, slides or more detail on any of the work above.</p>
-          <div class="mt-5 flex flex-wrap gap-3">
-            <a href="mailto:showrinrahman26@gmail.com"
-              class="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-slate-900 hover:bg-blue-50"><i
-                class="fas fa-envelope"></i> showrinrahman26@gmail.com</a>
-            <a href="CV_OF_Showrin_Rahman.pdf" target="_blank" rel="noopener"
-              class="inline-flex items-center gap-2 rounded-lg border border-white/30 px-4 py-2.5 text-sm font-semibold text-white hover:bg-white/10"><i
-                class="fas fa-file-pdf"></i> Download CV</a>
+          <div class="lg:flex lg:items-center lg:justify-between lg:gap-8">
+            <div class="min-w-0">
+              <h2 class="mt-1 font-serif text-2xl font-semibold sm:text-3xl">Let's talk research</h2>
+              <p class="mt-3 max-w-2xl text-sm leading-relaxed text-slate-300">I am looking for PhD positions and research
+                collaborations in computer vision and geospatial AI. Email is the best way to reach me, and I am happy to
+                share code, slides or more detail on any of the work above.</p>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-3 lg:mt-0 lg:flex-none lg:flex-col xl:flex-row">
+              <a href="mailto:showrinrahman26@gmail.com"
+                class="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-slate-900 hover:bg-blue-50"><i
+                  class="fas fa-envelope"></i> showrinrahman26@gmail.com</a>
+              <a href="CV_OF_Showrin_Rahman.pdf" target="_blank" rel="noopener"
+                class="inline-flex items-center gap-2 rounded-lg border border-white/30 px-4 py-2.5 text-sm font-semibold text-white hover:bg-white/10"><i
+                  class="fas fa-file-pdf"></i> Download CV</a>
+            </div>
           </div>
-          <div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate-300">
+          <div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate-300 lg:border-t lg:border-white/10 lg:pt-5">
             <a class="hover:text-white" href="https://www.linkedin.com/in/showrin-rahman" target="_blank" rel="noopener"><i class="fab fa-linkedin mr-1.5"></i>LinkedIn</a>
             <a class="hover:text-white" href="https://github.com/showrin20" target="_blank" rel="noopener"><i class="fab fa-github mr-1.5"></i>GitHub</a>
             <a class="hover:text-white" href="https://orcid.org/0009-0000-0588-3496" target="_blank" rel="noopener"><i class="ai ai-orcid mr-1.5"></i>ORCID</a>
