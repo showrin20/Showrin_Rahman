@@ -85,7 +85,6 @@
   <style type="text/tailwindcss">
     @layer components {
       .card { @apply rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900; }
-      .section-kicker { @apply mb-1 text-xs font-semibold uppercase tracking-widest text-blue-700 dark:text-blue-400; }
       .section-title { @apply font-serif text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl dark:text-white; }
       .section-lead { @apply mt-2 max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-400; }
       .body-text { @apply text-[15px] leading-relaxed text-slate-700 dark:text-slate-300; }
@@ -107,7 +106,7 @@
       .pub-title { @apply font-serif text-[17px] font-semibold leading-snug text-slate-900 dark:text-white; }
       .pub-authors { @apply mt-1 text-sm text-slate-600 dark:text-slate-400; }
       .pub-venue { @apply mt-0.5 text-sm italic text-slate-500 dark:text-slate-400; }
-      .pub-tldr { @apply mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300; }
+      .pub-tldr { @apply mt-2 max-w-[75ch] text-sm leading-relaxed text-slate-700 dark:text-slate-300; }
       .bib { @apply mt-2 overflow-x-auto rounded-lg bg-slate-950 p-3 pr-16 font-mono text-[11px] leading-relaxed text-slate-100; }
       .tl-dot { @apply absolute -left-[calc(1.5rem+6px)] top-6 h-2.5 w-2.5 rounded-full ring-4 ring-slate-50 dark:ring-slate-950; }
       .award-thumb { @apply h-16 w-16 flex-none rounded-lg border border-slate-200 object-cover dark:border-slate-700; }
@@ -131,6 +130,11 @@
     .no-scrollbar::-webkit-scrollbar { display: none; }
     details > summary::-webkit-details-marker { display: none; }
     :focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; border-radius: 4px; }
+    html { accent-color: #1d4ed8; caret-color: #1d4ed8; scrollbar-color: #cbd5e1 transparent; }
+    html.dark { accent-color: #60a5fa; caret-color: #60a5fa; scrollbar-color: #334155 transparent; }
+    ::selection { background: #bfdbfe; color: #0f172a; }
+    html.dark ::selection { background: #1e3a8a; color: #f8fafc; }
+    .link { text-underline-offset: 3px; }
   </style>
 </head>
 
@@ -232,9 +236,10 @@
       <section id="About">
         <div class="flex flex-col-reverse gap-6 sm:flex-row sm:items-start">
           <div class="min-w-0 flex-1">
-            <p class="section-kicker">Computer Vision · Geospatial AI · Generative Models</p>
             <h1 class="font-serif text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl dark:text-white">
               Showrin Rahman</h1>
+            <p class="mt-2 font-serif text-lg text-blue-800 dark:text-blue-300">Computer vision, geospatial AI and
+              generative models</p>
             <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">
               <span class="block sm:inline">AI Application Developer, <span class="font-medium text-slate-800 dark:text-slate-200">ACI PLC</span></span>
               <span class="mx-1 hidden text-slate-300 sm:inline dark:text-slate-600">|</span>
@@ -262,7 +267,7 @@
           </div>
         </div>
 
-        <div class="mt-6 space-y-4 body-text">
+        <div class="mt-6 max-w-[70ch] space-y-4 body-text">
           <p>
             I am a computer vision researcher from Bangladesh. I completed my B.Sc. in Computer Science at BRAC
             University in 2025 (CGPA 3.62/4.00, cum laude), including a fully funded exchange semester at
@@ -291,61 +296,44 @@
           </p>
         </div>
 
-        <div class="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
-          <a href="#Publications" class="card !p-4 transition-shadow hover:shadow-md">
-            <p class="font-serif text-3xl font-semibold text-slate-900 dark:text-white">3</p>
-            <p class="text-sm font-medium text-slate-800 dark:text-slate-200">Peer-reviewed papers</p>
-            <p class="text-xs text-slate-500 dark:text-slate-400">IEEE (2) · Springer (1)</p>
-          </a>
-          <a href="#Publications" class="card !p-4 transition-shadow hover:shadow-md">
-            <p class="font-serif text-3xl font-semibold text-slate-900 dark:text-white">2</p>
-            <p class="text-sm font-medium text-slate-800 dark:text-slate-200">arXiv preprints</p>
-            <p class="text-xs text-slate-500 dark:text-slate-400">2025 · 2026</p>
-          </a>
-          <a href="#Education" class="card !p-4 transition-shadow hover:shadow-md">
-            <p class="font-serif text-3xl font-semibold text-slate-900 dark:text-white">3.62</p>
-            <p class="text-sm font-medium text-slate-800 dark:text-slate-200">CGPA / 4.00</p>
-            <p class="text-xs text-slate-500 dark:text-slate-400">Cum laude · Dean's List ×2</p>
-          </a>
-          <a href="#Education" class="card !p-4 transition-shadow hover:shadow-md">
-            <p class="font-serif text-3xl font-semibold text-slate-900 dark:text-white">OSUN</p>
-            <p class="text-sm font-medium text-slate-800 dark:text-slate-200">Exchange scholar</p>
-            <p class="text-xs text-slate-500 dark:text-slate-400">Bard College, NY · 2024</p>
-          </a>
-        </div>
+        <ul class="mt-6 flex flex-col gap-y-1.5 border-t sm:flex-row sm:flex-wrap sm:gap-x-6 sm:gap-y-2 border-slate-200 pt-4 text-sm text-slate-600 dark:border-slate-800 dark:text-slate-400">
+          <li><a class="hover:text-slate-900 dark:hover:text-white" href="#Publications"><strong class="font-semibold text-slate-900 dark:text-white">3</strong> peer-reviewed papers (IEEE ×2, Springer)</a></li>
+          <li><a class="hover:text-slate-900 dark:hover:text-white" href="#Publications"><strong class="font-semibold text-slate-900 dark:text-white">2</strong> arXiv preprints</a></li>
+          <li><a class="hover:text-slate-900 dark:hover:text-white" href="#Education">CGPA <strong class="font-semibold text-slate-900 dark:text-white">3.62</strong>/4.00, cum laude</a></li>
+          <li><a class="hover:text-slate-900 dark:hover:text-white" href="#Education">OSUN exchange scholar, Bard College</a></li>
+        </ul>
       </section>
 
       <!-- ============ NEWS ============ -->
       <section id="News">
-        <p class="section-kicker">Updates</p>
         <h2 class="section-title">News</h2>
         <ul class="mt-5 divide-y divide-slate-200 dark:divide-slate-800">
           <li class="grid gap-1 py-3 sm:grid-cols-[6.5rem_1fr]">
-            <span class="text-sm font-semibold text-blue-700 dark:text-blue-400">Nov 2026</span>
+            <span class="text-sm font-semibold text-blue-700 dark:text-blue-400 tabular-nums">Nov 2026</span>
             <span class="text-sm text-slate-700 dark:text-slate-300">New preprint on arXiv:
               <a class="link" href="#pub-gfm">Benchmarking Geospatial Foundation Models under Calibrated Label
                 Errors</a>.</span>
           </li>
           <li class="grid gap-1 py-3 sm:grid-cols-[6.5rem_1fr]">
-            <span class="text-sm font-semibold text-blue-700 dark:text-blue-400">Feb 2026</span>
+            <span class="text-sm font-semibold text-blue-700 dark:text-blue-400 tabular-nums">Feb 2026</span>
             <span class="text-sm text-slate-700 dark:text-slate-300">Joined <strong>ACI PLC</strong> as an AI
               Application Developer, working on controllable garment generation and diffusion-based virtual
               try-on.</span>
           </li>
           <li class="grid gap-1 py-3 sm:grid-cols-[6.5rem_1fr]">
-            <span class="text-sm font-semibold text-blue-700 dark:text-blue-400">Sep 2025</span>
+            <span class="text-sm font-semibold text-blue-700 dark:text-blue-400 tabular-nums">Sep 2025</span>
             <span class="text-sm text-slate-700 dark:text-slate-300">Graduated from BRAC University with a B.Sc. in
               Computer Science (CGPA 3.62/4.00, cum laude), with a <a class="link" href="#pub-thesis">thesis</a> on
               self-supervised SAR segmentation.</span>
           </li>
           <li class="grid gap-1 py-3 sm:grid-cols-[6.5rem_1fr]">
-            <span class="text-sm font-semibold text-blue-700 dark:text-blue-400">Aug 2025</span>
+            <span class="text-sm font-semibold text-blue-700 dark:text-blue-400 tabular-nums">Aug 2025</span>
             <span class="text-sm text-slate-700 dark:text-slate-300">Gave an oral presentation of our
               <a class="link" href="#pub-acdsa">Jamuna riverbank change detection paper</a> at IEEE ACDSA 2025,
               Antalya, Türkiye.</span>
           </li>
           <li class="grid gap-1 py-3 sm:grid-cols-[6.5rem_1fr]">
-            <span class="text-sm font-semibold text-blue-700 dark:text-blue-400">Jul 2025</span>
+            <span class="text-sm font-semibold text-blue-700 dark:text-blue-400 tabular-nums">Jul 2025</span>
             <span class="text-sm text-slate-700 dark:text-slate-300">Started an R&amp;D collaboration with 276
               Holdings (Seoul) on intelligent document processing, and joined Ontik Technology as an AI Intern.</span>
           </li>
@@ -359,17 +347,17 @@
           </summary>
           <ul class="mt-2 divide-y divide-slate-200 dark:divide-slate-800">
             <li class="grid gap-1 py-3 sm:grid-cols-[6.5rem_1fr]">
-              <span class="text-sm font-semibold text-blue-700 dark:text-blue-400">Jun 2025</span>
+              <span class="text-sm font-semibold text-blue-700 dark:text-blue-400 tabular-nums">Jun 2025</span>
               <span class="text-sm text-slate-700 dark:text-slate-300">Our <a class="link" href="#pub-msfaa">MSFAA image
                   deblurring paper</a> was published at IEEE EUROCON 2025, Gdynia, Poland.</span>
             </li>
             <li class="grid gap-1 py-3 sm:grid-cols-[6.5rem_1fr]">
-              <span class="text-sm font-semibold text-blue-700 dark:text-blue-400">May 2025</span>
+              <span class="text-sm font-semibold text-blue-700 dark:text-blue-400 tabular-nums">May 2025</span>
               <span class="text-sm text-slate-700 dark:text-slate-300"><a class="link"
                   href="#pub-textdiffuser">TextDiffuser-RL</a> preprint released on arXiv.</span>
             </li>
             <li class="grid gap-1 py-3 sm:grid-cols-[6.5rem_1fr]">
-              <span class="text-sm font-semibold text-blue-700 dark:text-blue-400">Spring 2024</span>
+              <span class="text-sm font-semibold text-blue-700 dark:text-blue-400 tabular-nums">Spring 2024</span>
               <span class="text-sm text-slate-700 dark:text-slate-300">Spent a fully funded exchange semester at Bard
                 College, New York, as an OSUN Undergraduate Mobility Scholar.</span>
             </li>
@@ -379,36 +367,32 @@
 
       <!-- ============ RESEARCH ============ -->
       <section id="Research">
-        <p class="section-kicker">Research</p>
         <h2 class="section-title">Research Interests</h2>
         <p class="section-lead">My work follows one thread: making vision models reliable when labels are scarce or
           imperfect, with a focus on monitoring climate risk from satellite imagery.</p>
 
         <!-- Research arc on one problem -->
-        <div class="card mt-6">
-          <p class="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">One problem,
-            three steps: riverbank erosion in Bangladesh</p>
+        <div class="mt-8">
+          <h3 class="font-serif text-lg font-semibold text-slate-900 dark:text-white">One problem, three steps:
+            riverbank erosion in Bangladesh</h3>
           <ol class="mt-4 grid gap-3 md:grid-cols-3">
-            <li class="relative rounded-xl bg-slate-50 p-4 dark:bg-slate-800/60">
-              <p class="text-[11px] font-semibold uppercase tracking-wide text-violet-700 dark:text-violet-300">2025 ·
-                IEEE ACDSA</p>
-              <p class="mt-1 text-sm font-semibold text-slate-900 dark:text-white">Optical imagery + spectral indices</p>
+            <li class="card !p-4">
+              <p class="text-sm font-semibold text-slate-900 dark:text-white"><span class="mr-1.5 tabular-nums text-blue-700 dark:text-blue-400">1.</span>Optical imagery + spectral indices</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">2025 · IEEE ACDSA</p>
               <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Supervised change detection on
                 the Jamuna River in Google Earth Engine.</p>
               <a href="#pub-acdsa" class="mt-2 inline-block text-xs font-medium text-blue-700 hover:underline dark:text-blue-400">Paper</a>
             </li>
-            <li class="relative rounded-xl bg-slate-50 p-4 dark:bg-slate-800/60">
-              <p class="text-[11px] font-semibold uppercase tracking-wide text-emerald-700 dark:text-emerald-300">2025 ·
-                B.Sc. thesis</p>
-              <p class="mt-1 text-sm font-semibold text-slate-900 dark:text-white">SAR + self-supervised learning</p>
+            <li class="card !p-4">
+              <p class="text-sm font-semibold text-slate-900 dark:text-white"><span class="mr-1.5 tabular-nums text-blue-700 dark:text-blue-400">2.</span>SAR + self-supervised learning</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">2025 · B.Sc. thesis</p>
               <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Label-free land/water
                 segmentation of Sentinel-1 time series with MAE and Mamba.</p>
               <a href="#pub-thesis" class="mt-2 inline-block text-xs font-medium text-blue-700 hover:underline dark:text-blue-400">Thesis</a>
             </li>
-            <li class="relative rounded-xl bg-slate-50 p-4 dark:bg-slate-800/60">
-              <p class="text-[11px] font-semibold uppercase tracking-wide text-rose-700 dark:text-rose-300">2026 · arXiv
-              </p>
-              <p class="mt-1 text-sm font-semibold text-slate-900 dark:text-white">Foundation models + noisy labels</p>
+            <li class="card !p-4">
+              <p class="text-sm font-semibold text-slate-900 dark:text-white"><span class="mr-1.5 tabular-nums text-blue-700 dark:text-blue-400">3.</span>Foundation models + noisy labels</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">2026 · arXiv</p>
               <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">How much do pretrained
                 geospatial encoders help when the training labels are wrong?</p>
               <a href="#pub-gfm" class="mt-2 inline-block text-xs font-medium text-blue-700 hover:underline dark:text-blue-400">Preprint</a>
@@ -416,12 +400,9 @@
           </ol>
         </div>
 
-        <div class="mt-4 grid gap-4 md:grid-cols-3">
-          <article class="card flex flex-col">
-            <span
-              class="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300"><i
-                class="fas fa-globe-asia"></i></span>
-            <h3 class="mt-3 font-serif text-lg font-semibold text-slate-900 dark:text-white">Label-efficient learning for
+        <div class="mt-10 grid gap-8 md:grid-cols-3">
+          <article class="flex flex-col border-t-2 border-slate-900 pt-4 dark:border-slate-200">
+            <h3 class="font-serif text-lg font-semibold text-slate-900 dark:text-white">Label-efficient learning for
               Earth observation</h3>
             <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">Self-supervised
               pretraining (Masked Autoencoders, Mamba state-space models) for SAR and multispectral imagery, and honest
@@ -432,11 +413,8 @@
               <a href="#pub-acdsa" class="chip chip-blue">IEEE ACDSA 2025</a>
             </div>
           </article>
-          <article class="card flex flex-col">
-            <span
-              class="flex h-10 w-10 items-center justify-center rounded-lg bg-violet-50 text-violet-700 dark:bg-violet-500/10 dark:text-violet-300"><i
-                class="fas fa-magic"></i></span>
-            <h3 class="mt-3 font-serif text-lg font-semibold text-slate-900 dark:text-white">Controllable generative
+          <article class="flex flex-col border-t-2 border-slate-900 pt-4 dark:border-slate-200">
+            <h3 class="font-serif text-lg font-semibold text-slate-900 dark:text-white">Controllable generative
               models</h3>
             <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">Diffusion models that
               follow structure: segmentation masks to avoid copying copyrighted sources, reinforcement-learning layouts
@@ -447,11 +425,8 @@
               <a href="#Experience" class="chip">ACI PLC</a>
             </div>
           </article>
-          <article class="card flex flex-col">
-            <span
-              class="flex h-10 w-10 items-center justify-center rounded-lg bg-sky-50 text-sky-700 dark:bg-sky-500/10 dark:text-sky-300"><i
-                class="fas fa-eye"></i></span>
-            <h3 class="mt-3 font-serif text-lg font-semibold text-slate-900 dark:text-white">Image restoration for
+          <article class="flex flex-col border-t-2 border-slate-900 pt-4 dark:border-slate-200">
+            <h3 class="font-serif text-lg font-semibold text-slate-900 dark:text-white">Image restoration for
               real-world vision</h3>
             <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">Adaptive multi-scale
               attention for spatially-varying blur, carried from a conference paper into OCR pipelines for degraded
@@ -468,7 +443,6 @@
       <section id="Publications">
         <div class="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <p class="section-kicker">Publications</p>
             <h2 class="section-title">Papers &amp; Preprints</h2>
           </div>
           <a href="https://orcid.org/0009-0000-0588-3496" target="_blank" rel="noopener" class="btn-sm"><i
@@ -482,17 +456,17 @@
         <div class="space-y-4">
 
           <article id="pub-gfm" class="pub">
-            <div class="pub-tile bg-gradient-to-br from-rose-500 to-rose-700"><span class="text-xs opacity-80">arXiv</span><span class="text-xl">2026</span></div>
+            <div class="pub-tile bg-rose-700"><span class="text-xs opacity-80">arXiv</span><span class="text-xl">2026</span></div>
             <div class="min-w-0 flex-1">
-              <div class="mb-1.5 flex flex-wrap items-center gap-2">
-                <span class="badge bg-rose-50 text-rose-700 dark:bg-rose-500/10 dark:text-rose-300">Preprint</span>
-                <span class="text-xs text-slate-500 dark:text-slate-400">cs.CV · Nov 2026</span>
-              </div>
               <h4 class="pub-title">Benchmarking Geospatial Foundation Models under Calibrated Label Errors</h4>
               <p class="pub-authors">Mollah Md Saif<sup>*</sup>, <span class="me">Showrin Rahman</span><sup>*</sup>, Anindya
                 Majumder, Sowad Rahman, Md. Golam Rabiul Alam <span class="text-xs text-slate-500 dark:text-slate-400">(<sup>*</sup>equal
                 contribution)</span></p>
               <p class="pub-venue">arXiv:2611.30215, 2026</p>
+              <div class="mt-2 flex flex-wrap items-center gap-2">
+                <span class="badge bg-rose-50 text-rose-700 dark:bg-rose-500/10 dark:text-rose-300">Preprint</span>
+                <span class="text-xs text-slate-500 dark:text-slate-400">cs.CV · Nov 2026</span>
+              </div>
               <p class="pub-tldr">A benchmark protocol for fine-tuning geospatial foundation models (GFMs) with imperfect
                 labels: four spatially structured label-error types, calibrated to equal label mIoU, tested across
                 <strong>9 encoders, 6 decoder heads and 10 datasets</strong> with paired contrasts and a ±3-point
@@ -520,15 +494,15 @@
           <article id="pub-textdiffuser" class="pub">
             <img class="pub-img" src="images/web/textdiffuser-rl.webp" alt="Text-to-image samples with rendered text from TextDiffuser-RL" loading="lazy">
             <div class="min-w-0 flex-1">
-              <div class="mb-1.5 flex flex-wrap items-center gap-2">
-                <span class="badge bg-rose-50 text-rose-700 dark:bg-rose-500/10 dark:text-rose-300">Preprint</span>
-                <span class="text-xs text-slate-500 dark:text-slate-400">cs.CV · May 2025</span>
-              </div>
               <h4 class="pub-title">TextDiffuser-RL: Efficient and Robust Text Layout Optimization for High-Fidelity
                 Text-to-Image Synthesis</h4>
               <p class="pub-authors">Kazi Mahathir Rahman, <span class="me">Showrin Rahman</span>, Sharmin Sultana
                 Srishty</p>
               <p class="pub-venue">arXiv:2505.19291, 2025</p>
+              <div class="mt-2 flex flex-wrap items-center gap-2">
+                <span class="badge bg-rose-50 text-rose-700 dark:bg-rose-500/10 dark:text-rose-300">Preprint</span>
+                <span class="text-xs text-slate-500 dark:text-slate-400">cs.CV · May 2025</span>
+              </div>
               <p class="pub-tldr">Replaces the layout stage of text-to-image diffusion with a reinforcement-learning
                 layout planner, so rendered text lands in the right place without the heavy layout model. The pipeline
                 runs <strong>42.29× faster than TextDiffuser-2</strong> and needs only 2 MB of CPU RAM for layout
@@ -558,18 +532,18 @@
         <div class="space-y-4">
 
           <article id="pub-acdsa" class="pub">
-            <div class="pub-tile bg-gradient-to-br from-violet-500 to-violet-700"><span class="text-xs opacity-80">IEEE ACDSA</span><span class="text-xl">2025</span></div>
+            <div class="pub-tile bg-teal-700"><span class="text-xs opacity-80">IEEE ACDSA</span><span class="text-xl">2025</span></div>
             <div class="min-w-0 flex-1">
-              <div class="mb-1.5 flex flex-wrap items-center gap-2">
-                <span class="badge bg-violet-50 text-violet-700 dark:bg-violet-500/10 dark:text-violet-300">Conference</span>
-                <span class="badge bg-amber-50 text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">Oral presentation</span>
-              </div>
               <h4 class="pub-title">Riverbank Change Detection in the Jamuna River Basin, Bangladesh: A Remote Sensing
                 and Machine Learning Approach</h4>
               <p class="pub-authors">Sowad Rahman, <span class="me">Showrin Rahman</span>, M. Jawad, M. Foysal, M.
                 Hossain</p>
               <p class="pub-venue">IEEE International Conference on Artificial Intelligence, Computer, Data Sciences and
                 Applications (ACDSA), Antalya, Türkiye, 2025</p>
+              <div class="mt-2 flex flex-wrap items-center gap-2">
+                <span class="badge bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-300">Conference</span>
+                <span class="badge bg-amber-50 text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">Oral presentation</span>
+              </div>
               <p class="pub-tldr">A multi-temporal change detection study of the Jamuna River that combines Sentinel-2
                 multispectral imagery, spectral indices (NDWI, NDVI) and supervised classifiers in Google Earth Engine
                 to track how the riverbanks move over time.</p>
@@ -593,17 +567,17 @@
           </article>
 
           <article id="pub-msfaa" class="pub">
-            <div class="pub-tile bg-gradient-to-br from-blue-600 to-blue-800"><span class="text-xs opacity-80">IEEE EUROCON</span><span class="text-xl">2025</span></div>
+            <div class="pub-tile bg-blue-700"><span class="text-xs opacity-80">IEEE EUROCON</span><span class="text-xl">2025</span></div>
             <div class="min-w-0 flex-1">
-              <div class="mb-1.5 flex flex-wrap items-center gap-2">
-                <span class="badge bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-300">Conference</span>
-                <span class="text-xs text-slate-500 dark:text-slate-400">pp. 1–5</span>
-              </div>
               <h4 class="pub-title">Multi-Scale Feature Fusion with Adaptive Attention for Robust Image Deblurring</h4>
               <p class="pub-authors">Sowad Rahman, <span class="me">Showrin Rahman</span>, Kyung Seo Kim, Md. Tanvir
                 Jawad</p>
               <p class="pub-venue">IEEE EUROCON 2025, 21st International Conference on Smart Technologies, Gdynia,
                 Poland</p>
+              <div class="mt-2 flex flex-wrap items-center gap-2">
+                <span class="badge bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-300">Conference</span>
+                <span class="text-xs text-slate-500 dark:text-slate-400">pp. 1–5</span>
+              </div>
               <p class="pub-tldr">Proposes MSFAA, which weighs multi-scale features by local blur, and a Context-Aware
                 Feature Importance (CAFI) module that spends compute on the hardest regions. On spatially-varying blur it
                 improves quality by an average of <strong>+2.1 dB PSNR and +0.043 SSIM</strong> while cutting
@@ -631,16 +605,16 @@
           <article id="pub-twig" class="pub">
             <img class="pub-img" src="images/web/twig.webp" alt="Original images next to TWIG generated images" loading="lazy">
             <div class="min-w-0 flex-1">
-              <div class="mb-1.5 flex flex-wrap items-center gap-2">
-                <span class="badge bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">Book chapter</span>
-                <span class="text-xs text-slate-500 dark:text-slate-400">Springer IFIP AICT, vol. 705</span>
-              </div>
               <h4 class="pub-title">TWIG: Two-Step Image Generation Using Segmentation Masks as an Intermediary in
                 Diffusion Models to Prevent Copyright Infringement</h4>
               <p class="pub-authors">Mazharul Islam Rakib, <span class="me">Showrin Rahman</span>, Joyanta Jyoti Mondal,
                 Xi Xiao, David Lewis, Alessandra Mileo, Meem Arafat Manab</p>
               <p class="pub-venue">Privacy and Identity Management, IFIP Advances in Information and Communication
                 Technology, vol. 705, Springer</p>
+              <div class="mt-2 flex flex-wrap items-center gap-2">
+                <span class="badge bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">Book chapter</span>
+                <span class="text-xs text-slate-500 dark:text-slate-400">Springer IFIP AICT, vol. 705</span>
+              </div>
               <p class="pub-tldr">Generates a segmentation mask from the prompt first, then the image conditioned on that
                 mask. Images with the same segmentation mask as a source are more likely to be flagged as copies, so
                 steering the mask keeps the output away from copyrighted sources without retraining the diffusion
@@ -672,12 +646,12 @@
         <article id="pub-thesis" class="pub">
           <img class="pub-img" src="images/web/sar-river.webp" alt="SAR image of a river channel" loading="lazy">
           <div class="min-w-0 flex-1">
-            <div class="mb-1.5 flex flex-wrap items-center gap-2">
+            <h4 class="pub-title">MAMT: Masked Autoencoder and Mamba-Based Self-Supervised Segmentation of SAR Imagery
+              for Riverbank Erosion Detection</h4>
+            <div class="mt-2 flex flex-wrap items-center gap-2">
               <span class="badge bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">B.Sc. thesis</span>
               <span class="text-xs text-slate-500 dark:text-slate-400">BRAC University · 2025</span>
             </div>
-            <h4 class="pub-title">MAMT: Masked Autoencoder and Mamba-Based Self-Supervised Segmentation of SAR Imagery
-              for Riverbank Erosion Detection</h4>
             <p class="pub-tldr">Fills temporal gaps in Sentinel-1 SAR time series with GANs, then segments land and
               water <strong>without labeled data</strong> using a convolutional Masked Autoencoder with Mamba blocks.
               Across five rivers from 2015 to 2024 it reaches an average river <strong>IoU of 0.855 and Dice of
@@ -696,7 +670,6 @@
 
       <!-- ============ EXPERIENCE ============ -->
       <section id="Experience">
-        <p class="section-kicker">Experience</p>
         <h2 class="section-title">Research &amp; Industry Experience</h2>
 
         <ol class="relative ml-2 mt-6 space-y-6 border-l-2 border-slate-200 pl-6 dark:border-slate-800">
@@ -711,7 +684,7 @@
                 </div>
                 <div class="flex flex-col items-end gap-1">
                   <span class="badge bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Industry</span>
-                  <span class="text-xs text-slate-500 dark:text-slate-400">Feb 2026 – Present</span>
+                  <span class="text-xs text-slate-500 dark:text-slate-400 tabular-nums">Feb 2026 – Present</span>
                 </div>
               </div>
               <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
@@ -743,7 +716,7 @@
                 </div>
                 <div class="flex flex-col items-end gap-1">
                   <span class="badge bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">Research</span>
-                  <span class="text-xs text-slate-500 dark:text-slate-400">Jul 2025 – Dec 2025</span>
+                  <span class="text-xs text-slate-500 dark:text-slate-400 tabular-nums">Jul 2025 – Dec 2025</span>
                 </div>
               </div>
               <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
@@ -768,7 +741,7 @@
                 </div>
                 <div class="flex flex-col items-end gap-1">
                   <span class="badge bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Industry</span>
-                  <span class="text-xs text-slate-500 dark:text-slate-400">Jul 2025 – Feb 2026</span>
+                  <span class="text-xs text-slate-500 dark:text-slate-400 tabular-nums">Jul 2025 – Feb 2026</span>
                 </div>
               </div>
               <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
@@ -794,7 +767,7 @@
                 </div>
                 <div class="flex flex-col items-end gap-1">
                   <span class="badge bg-amber-50 text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">Teaching</span>
-                  <span class="text-xs text-slate-500 dark:text-slate-400">Dec 2024 – Jul 2025</span>
+                  <span class="text-xs text-slate-500 dark:text-slate-400 tabular-nums">Dec 2024 – Jul 2025</span>
                 </div>
               </div>
               <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
@@ -815,7 +788,7 @@
                 </div>
                 <div class="flex flex-col items-end gap-1">
                   <span class="badge bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Industry</span>
-                  <span class="text-xs text-slate-500 dark:text-slate-400">Jun 2024 – Dec 2024</span>
+                  <span class="text-xs text-slate-500 dark:text-slate-400 tabular-nums">Jun 2024 – Dec 2024</span>
                 </div>
               </div>
               <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700 marker:text-slate-400 dark:text-slate-300">
@@ -829,7 +802,6 @@
 
       <!-- ============ PROJECTS ============ -->
       <section id="Projects">
-        <p class="section-kicker">Projects</p>
         <h2 class="section-title">Research Projects</h2>
         <p class="section-lead">Experimental work around my publications, from hackathon prototypes to course
           research.</p>
@@ -961,7 +933,6 @@
 
       <!-- ============ EDUCATION ============ -->
       <section id="Education">
-        <p class="section-kicker">Education</p>
         <h2 class="section-title">Education &amp; Activities</h2>
 
         <div class="mt-6 space-y-4">
@@ -971,7 +942,7 @@
                 <h3 class="font-semibold text-slate-900 dark:text-white">BRAC University, Dhaka, Bangladesh</h3>
                 <p class="text-sm text-slate-600 dark:text-slate-400">B.Sc. in Computer Science</p>
               </div>
-              <span class="text-xs text-slate-500 dark:text-slate-400">Jun 2021 – Sep 2025</span>
+              <span class="text-xs text-slate-500 dark:text-slate-400 tabular-nums">Jun 2021 – Sep 2025</span>
             </div>
             <div class="mt-3 flex flex-wrap gap-1.5">
               <span class="chip chip-blue">CGPA 3.62 / 4.00</span>
@@ -1007,7 +978,7 @@
                 <p class="text-sm text-slate-600 dark:text-slate-400">OSUN Undergraduate Student Mobility Exchange, Spring
                   2024</p>
               </div>
-              <span class="text-xs text-slate-500 dark:text-slate-400">Jan 2024 – May 2024</span>
+              <span class="text-xs text-slate-500 dark:text-slate-400 tabular-nums">Jan 2024 – May 2024</span>
             </div>
             <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">Fully funded semester through the
               OSUN Undergraduate Mobility Programme for sustainability and climate. Alongside my courses I worked on
@@ -1021,7 +992,7 @@
                 <h3 class="font-semibold text-slate-900 dark:text-white">Holy Cross College, Dhaka, Bangladesh</h3>
                 <p class="text-sm text-slate-600 dark:text-slate-400">Higher Secondary Certificate · GPA 5.00 / 5.00</p>
               </div>
-              <span class="text-xs text-slate-500 dark:text-slate-400">2018 – 2020</span>
+              <span class="text-xs text-slate-500 dark:text-slate-400 tabular-nums">2018 – 2020</span>
             </div>
           </article>
         </div>
@@ -1030,19 +1001,15 @@
           Activities</h3>
         <div class="grid gap-4 sm:grid-cols-2">
           <article class="card">
-            <div class="flex flex-wrap items-start justify-between gap-2">
-              <h4 class="font-semibold text-slate-900 dark:text-white">BRACU Mongol Tori <span class="font-normal text-slate-500 dark:text-slate-400">· Senior I</span></h4>
-              <span class="text-xs text-slate-500 dark:text-slate-400">Feb 2022 – Dec 2023</span>
-            </div>
+            <h4 class="font-semibold text-slate-900 dark:text-white">BRACU Mongol Tori</h4>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Senior I · <span class="tabular-nums">Feb 2022 – Dec 2023</span></p>
             <p class="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">Built an offline rover mapping
               system with OpenStreetMap that gave a 20% efficiency gain, using OpenCV, YOLOv5, Roboflow and Kaggle
               datasets, and built the frontend of the team website.</p>
           </article>
           <article class="card">
-            <div class="flex flex-wrap items-start justify-between gap-2">
-              <h4 class="font-semibold text-slate-900 dark:text-white">Robotics Club of BRAC University (ROBU) <span class="font-normal text-slate-500 dark:text-slate-400">· Secretary</span></h4>
-              <span class="text-xs text-slate-500 dark:text-slate-400">Jan 2024 – Jun 2024</span>
-            </div>
+            <h4 class="font-semibold text-slate-900 dark:text-white">Robotics Club of BRAC University (ROBU)</h4>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Secretary · <span class="tabular-nums">Jan 2024 – Jun 2024</span></p>
             <p class="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">Panelist in the 40-member Research
               and Project Management department. Managed the flagship Basics of Robotics course with Arduino and
               developed 5+ projects using ROS and OpenCV.</p>
@@ -1052,7 +1019,6 @@
 
       <!-- ============ AWARDS ============ -->
       <section id="Awards">
-        <p class="section-kicker">Recognition</p>
         <h2 class="section-title">Honors &amp; Awards</h2>
 
         <ul class="mt-6 grid gap-4 md:grid-cols-2">
@@ -1067,7 +1033,7 @@
             </div>
           </li>
           <li class="card flex gap-4 !p-4">
-            <span class="award-icon bg-violet-50 text-violet-700 dark:bg-violet-500/10 dark:text-violet-300"><i class="fas fa-globe-americas"></i></span>
+            <span class="award-icon bg-teal-50 text-teal-700 dark:bg-teal-500/10 dark:text-teal-300"><i class="fas fa-globe-americas"></i></span>
             <div class="min-w-0">
               <h3 class="text-sm font-semibold text-slate-900 dark:text-white">OSUN Undergraduate Mobility Scholarship
               </h3>
@@ -1131,7 +1097,6 @@
 
       <!-- ============ TALKS & MEDIA ============ -->
       <section id="Media">
-        <p class="section-kicker">Talks &amp; Media</p>
         <h2 class="section-title">Talks &amp; Appearances</h2>
 
         <div class="mt-6 grid gap-4 md:grid-cols-2">
@@ -1141,9 +1106,9 @@
               <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i class="fas fa-play ml-1"></i></span></span>
             </button>
             <div class="p-4">
-              <p class="text-[11px] font-semibold uppercase tracking-wide text-blue-700 dark:text-blue-400">Conference talk</p>
-              <h3 class="mt-0.5 text-sm font-semibold text-slate-900 dark:text-white">IEEE ACDSA 2025: Riverbank Change
+              <h3 class="text-sm font-semibold text-slate-900 dark:text-white">IEEE ACDSA 2025: Riverbank Change
                 Detection in the Jamuna River Basin</h3>
+              <p class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">Conference talk</p>
               <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Oral presentation of our remote sensing and
                 machine learning study at ACDSA 2025, Antalya, Türkiye.</p>
             </div>
@@ -1155,9 +1120,8 @@
               <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i class="fas fa-play ml-1"></i></span></span>
             </button>
             <div class="p-4">
-              <p class="text-[11px] font-semibold uppercase tracking-wide text-blue-700 dark:text-blue-400">Interview ·
-                Ontik Technology</p>
-              <h3 class="mt-0.5 text-sm font-semibold text-slate-900 dark:text-white">Tech Talk EP 06: Generative AI</h3>
+              <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Tech Talk EP 06: Generative AI</h3>
+              <p class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">Interview · Ontik Technology</p>
               <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">"AI is unpredictable and that is exactly what
                 makes it so exciting." A conversation on how generative AI is reshaping the way we think about
                 technology.</p>
@@ -1170,9 +1134,8 @@
               <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i class="fas fa-play ml-1"></i></span></span>
             </button>
             <div class="p-4">
-              <p class="text-[11px] font-semibold uppercase tracking-wide text-blue-700 dark:text-blue-400">Storytelling ·
-                Bard College</p>
-              <h3 class="mt-0.5 text-sm font-semibold text-slate-900 dark:text-white">TMI Project: Bard (2024)</h3>
+              <h3 class="text-sm font-semibold text-slate-900 dark:text-white">TMI Project: Bard (2024)</h3>
+              <p class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">Storytelling · Bard College</p>
               <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Honored to have spoken at the TMI Project Bard
                 2024 cohort. Sharing my journey, including the struggles and strengths, was an incredibly rewarding
                 experience.</p>
@@ -1185,10 +1148,9 @@
               <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i class="fas fa-play ml-1"></i></span></span>
             </button>
             <div class="p-4">
-              <p class="text-[11px] font-semibold uppercase tracking-wide text-blue-700 dark:text-blue-400">Short film ·
-                Spring 2024</p>
-              <h3 class="mt-0.5 text-sm font-semibold text-slate-900 dark:text-white">48-Hour Film Challenge, Bard
+              <h3 class="text-sm font-semibold text-slate-900 dark:text-white">48-Hour Film Challenge, Bard
                 College</h3>
+              <p class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">Short film · Spring 2024</p>
               <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Storytelling from in front of the camera, with a
                 diverse team under tight time constraints.</p>
             </div>
@@ -1199,9 +1161,8 @@
               <span class="absolute inset-0 flex items-center justify-center bg-slate-950/10"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform group-hover:scale-110"><i class="fas fa-play ml-1"></i></span></span>
             </button>
             <div class="flex flex-col p-4 md:p-5">
-              <p class="text-[11px] font-semibold uppercase tracking-wide text-blue-700 dark:text-blue-400">Teaching &amp;
-                outreach · YouTube</p>
-              <h3 class="mt-0.5 text-sm font-semibold text-slate-900 dark:text-white">TOKENIZE: Transformer in Bangla</h3>
+              <h3 class="text-sm font-semibold text-slate-900 dark:text-white">TOKENIZE: Transformer in Bangla</h3>
+              <p class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">Teaching &amp; outreach · YouTube</p>
               <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">My YouTube channel explains how language models
                 work, in Bangla, with hand-drawn animations. The <em>Transformer in Bangla</em> series walks from RNNs
                 through self-attention, positional encoding and multi-head attention to tokenization and next-token
@@ -1216,7 +1177,6 @@
 
       <!-- ============ SKILLS ============ -->
       <section id="Skills">
-        <p class="section-kicker">Toolkit</p>
         <h2 class="section-title">Skills</h2>
 
         <div class="card mt-6 divide-y divide-slate-200 !py-2 dark:divide-slate-800">
@@ -1278,7 +1238,6 @@
       <section id="Contact">
         <div
           class="rounded-2xl bg-gradient-to-br from-slate-900 to-blue-950 p-6 text-white shadow-lg sm:p-8 dark:from-slate-900 dark:to-blue-950 dark:ring-1 dark:ring-slate-800">
-          <p class="text-xs font-semibold uppercase tracking-widest text-blue-300">Contact</p>
           <h2 class="mt-1 font-serif text-2xl font-semibold sm:text-3xl">Let's talk research</h2>
           <p class="mt-3 max-w-2xl text-sm leading-relaxed text-slate-300">I am looking for PhD positions and research
             collaborations in computer vision and geospatial AI. Email is the best way to reach me, and I am happy to
