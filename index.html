@@ -795,7 +795,7 @@
                   constraints. Now integrating a pretrained <strong>diffusion-based virtual try-on</strong> model
                   for identity- and pose-preserving garment synthesis.</li>
                 <li>Built and launched <strong>gobroaad</strong>, a full-stack AI IELTS preparation platform (FastAPI,
-                  React/TypeScript) serving <strong>100+ users</strong>, with LLM-scored speaking, writing and listening
+                  React/TypeScript) serving <strong>450+ users</strong>, with LLM-scored speaking, writing and listening
                   modules, timed mock exams and PDF feedback reports.</li>
                 <li>Cut the response latency of an internal LangChain RAG assistant by <strong>50%</strong> (about 60 s
                   to 30 s) by reworking retrieval, chunking and orchestration. Added Google Drive and Calendar
@@ -1504,6 +1504,12 @@
     </div>
   </main>
 
+  <!-- Back to top -->
+  <button id="toTop" type="button" aria-label="Back to top" title="Back to top"
+    class="pointer-events-none fixed bottom-5 right-5 z-30 flex h-11 w-11 translate-y-3 items-center justify-center rounded-full bg-blue-700 text-white opacity-0 shadow-lg transition duration-300 hover:bg-blue-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 dark:bg-blue-600 dark:hover:bg-blue-500 dark:focus-visible:ring-offset-slate-950">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
   <script>
     // Animated sketch logo: show the finished drawing instead of the animation when motion is reduced
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -1568,6 +1574,17 @@
         btn.replaceWith(wrap);
       });
     });
+    // Back to top button
+    var toTop = document.getElementById('toTop');
+    var toggleToTop = function () {
+      var show = window.scrollY > 600;
+      toTop.classList.toggle('opacity-0', !show);
+      toTop.classList.toggle('translate-y-3', !show);
+      toTop.classList.toggle('pointer-events-none', !show);
+    };
+    window.addEventListener('scroll', toggleToTop, { passive: true });
+    toggleToTop();
+    toTop.addEventListener('click', function () { window.scrollTo({ top: 0 }); });
   </script>
 </body>
 
